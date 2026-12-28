@@ -1,0 +1,10 @@
+group,scoring,bmi3,roster,endpoint,participants,delta,lo,hi
+pooled,mean_individual_fit_loss,<25,I4,excluded_shift,97,-0.63,-0.73,-0.53
+pooled,mean_individual_fit_loss,<25,all,original_MAE,100,0.11,-0.01,0.24
+pooled,mean_individual_fit_loss,25–<30,I4,excluded_shift,100,-0.53,-0.61,-0.45
+pooled,mean_individual_fit_loss,25–<30,all,original_MAE,100,0.03,-0.05,0.11
+pooled,mean_individual_fit_loss,≥30,I4,excluded_shift,86,-0.66,-0.78,-0.55
+pooled,mean_individual_fit_loss,≥30,all,original_MAE,100,0.04,-0.07,0.15
+historical,mean_individual_fit_loss,<25,I4,excluded_shift,97,-0.658,-0.830,-0.437
+historical,mean_individual_fit_loss,25–<30,I4,excluded_shift,100,-0.517,-0.650,-0.359
+historical,mean_individual_fit_loss,≥30,I4,excluded_shift,86,-0.745,-0.909,-0.597

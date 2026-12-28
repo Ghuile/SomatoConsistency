@@ -1,0 +1,5 @@
+population,n,contrast,endpoint,delta,low,high
+complete_reduced_families,180,change in M2-M1,within_variance_bf_pp2,-0.029,-0.107,0.037
+complete_reduced_families,180,change in M2-M1,range_bf_pp,-0.022,-0.098,0.053
+complete_reduced_families,180,change in M1-M0_exposure,range_bf_pp,0.440,0.341,0.544
+partial_reduced_common_members,78,change in M2-M1,within_variance_bf_pp2,0.088,-0.035,0.225

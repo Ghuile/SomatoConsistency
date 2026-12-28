@@ -1,0 +1,5 @@
+analysis,model_id,objective,subgroup_type,max_range
+visual_robustness,cnn_frontal,M2,all,6.288
+visual_robustness,cnn_multiview,M2,all,2.733
+visual_robustness,deit_frontal,M2,all,8.411
+visual_robustness,deit_multiview,M2,all,5.686

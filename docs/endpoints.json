@@ -1,0 +1,2719 @@
+{
+  "scope": "Historical display IDs remain stable. The current field gives the destination of each record in the paper. The display_map.tsv file identifies the printed sources. Table and figure records and supporting endpoints. Sources point inside this reader tree. Selection rules refer to the files at display precision. outside_package records additional evidence needed. No raw data.",
+  "notation": "o = historical original prediction, f = qualified family predictions, y = observed DXA, pp = body-fat percentage points. F2 = four-input MLP. M0 exposure repeats originals. M1 adds reconstructions. M2 also penalises disagreement.",
+  "surface_error": "d is the average of the two directed mean distances to the globally nearest valid triangle, in mm. Use 16,384 area-stratified samples per direction for whole surfaces in canonical model space, or 4,096 for external torso comparisons.",
+  "sampling": "Unweighted. Draw n people with replacement, then s paired seed positions with replacement when crossed. Use their Cartesian product, preserving repeats, paired methods, members and fixed operations. Restart per roster and seed group or BMI stratum. Share indices within roster and analysis. Treat intervals as pointwise, unadjusted 95% percentiles conditional on the observed design. No model selection, survey or reuse adjustment.",
+  "ordered_training_seeds": [
+    1729,
+    2718,
+    3141,
+    4240682528,
+    3528801933,
+    2101532905,
+    1443386875,
+    3529192575,
+    1095227767,
+    386463878
+  ],
+  "operation_order": [
+    "abdominal_projection",
+    "torso_taper",
+    "gluteal_projection",
+    "upper_lower_distribution"
+  ],
+  "boundaries": {
+    "aggregate": "Read or rebuild group estimates at stated precision. Exact re-estimation requires linked private inputs.",
+    "design": "Redraw from the packaged plotting code. Participant selection cannot be rerun here.",
+    "private": "A description only. See outside_package and any partial summary listed in the record.",
+    "sensitivity": "Read stored bounds and counts only. Extending the paired draws requires the original matched arrays.",
+    "display": "Private rendered inputs are required. No companion reconstruction."
+  },
+  "sources": {
+    "review.overall": "results/SC-REVIEW-REANALYSIS-01-v1/overall.csv",
+    "review.availability": "results/SC-REVIEW-REANALYSIS-01-v1/availability.csv",
+    "review.bmi_contrasts": "results/SC-REVIEW-REANALYSIS-01-v1/bmi_contrasts.csv",
+    "review.fixed_numerical": "results/SC-REVIEW-REANALYSIS-01-v1/fixed_numerical.csv",
+    "revision.accuracy_contrasts": "results/SC-REVISION-EVIDENCE-01-v1/accuracy_contrasts.csv",
+    "revision.visual_selection": "results/SC-REVISION-EVIDENCE-01-v1/visual_selection.csv",
+    "revision.equation3_aggregate": "results/SC-REVISION-EVIDENCE-01-v1/equation3_aggregate.csv",
+    "revision.equation3_corrected": "results/SC-REVISION-EVIDENCE-01-v1/equation3_corrected.csv",
+    "revision.model_space_comparisons": "results/SC-REVISION-EVIDENCE-01-v1/model_space_comparisons.csv",
+    "revision.repair_contrasts": "results/SC-REVISION-EVIDENCE-01-v1/repair_contrasts.csv",
+    "revision.training_passes": "results/SC-REVISION-EVIDENCE-01-v1/training_passes.csv",
+    "revision.repair_distributions": "results/SC-REVISION-EVIDENCE-01-v1/repair_distributions.csv",
+    "omission.main_outcomes": "results/SC-DIRECTION-REPLICATION-01-v1/main_outcomes.csv",
+    "omission.percentage_reduction": "results/SC-DIRECTION-REPLICATION-01-v1/percentage_reduction.csv",
+    "omission.contrasts": "results/SC-DIRECTION-REPLICATION-01-v1/contrasts.csv",
+    "omission.bmi_contrasts": "results/SC-DIRECTION-REPLICATION-01-v1/bmi_contrasts.csv",
+    "transfer.input_summary": "results/SC-DIRECTION-TRANSFER-01-v1/input_summary.csv",
+    "waist.profiles": "results/SC-SELECTIVITY-01-v1/profiles.csv",
+    "waist.coverage": "results/SC-SELECTIVITY-01-v1/coverage.csv",
+    "waist.crossing_summary": "results/SC-SELECTIVITY-01-v1/crossing_summary.csv",
+    "waist.magnitude_summary": "results/SC-SELECTIVITY-01-v1/magnitude_summary.csv",
+    "aggregate.VALIDATION11_BASELINES": "results/aggregate/VALIDATION11_BASELINES.csv",
+    "aggregate.AUDIT3_STATS_ENSEMBLES": "results/aggregate/AUDIT3_STATS_ENSEMBLES.csv",
+    "aggregate.robustness07_ensemble": "results/aggregate/robustness07_ensemble.csv",
+    "aggregate.SAVED_DISTRIBUTION_SUBGROUP_AGGREGATES": "results/aggregate/SAVED_DISTRIBUTION_SUBGROUP_AGGREGATES.csv",
+    "aggregate.omission_sensitivity": "results/aggregate/omission_sensitivity.csv",
+    "plot": "scripts/plot_svg.py",
+    "cohort": "provenance/cohort_expected.json",
+    "waist_config": "configs/SC-SELECTIVITY-01-v1.json",
+    "omission.levels": "results/SC-DIRECTION-REPLICATION-01-v1/levels.csv",
+    "review.exposure_control": "results/SC-REVIEW-REANALYSIS-01-v1/exposure_control.csv",
+    "review.selection": "results/SC-REVIEW-REANALYSIS-01-v1/selection.csv",
+    "review.slots": "results/SC-REVIEW-REANALYSIS-01-v1/slots.csv",
+    "omission.directions": "results/SC-DIRECTION-REPLICATION-01-v1/directions.csv",
+    "waist.signed": "results/SC-SELECTIVITY-01-v1/signed_slope.csv"
+  },
+  "populations": {
+    "all": {
+      "n": 300,
+      "eligibility_and_exclusions": "Selected temporal originals, one per person. Keep all six without a family in accuracy."
+    },
+    "families": {
+      "n": 294,
+      "eligibility_and_exclusions": "At least two compatible members, including a qualifying anchor. Exclude six. 1,455 members. Original MAE still scores the historical original."
+    },
+    "five": {
+      "n": 283,
+      "eligibility_and_exclusions": "Exactly five qualified members per person. Exclude 17 from the family range."
+    },
+    "I4": {
+      "n": 283,
+      "eligibility_and_exclusions": "All four operation pairs. Exclude six without shifts and eleven partial families. 1,132 pairs per seed."
+    },
+    "available": {
+      "n": 294,
+      "eligibility_and_exclusions": "At least one pair. 1,161 of 1,200 intended pairs. Omit the six with none. Average observed operations per person. No imputation."
+    },
+    "validation": {
+      "n": 200,
+      "eligibility_and_exclusions": "Inner validation originals at development seed 1729. Separate from temporal testing."
+    },
+    "validation_families": {
+      "n": 98,
+      "eligibility_and_exclusions": "Among 100 allocated to reconstruction in inner validation, two lacked families."
+    },
+    "development": {
+      "n": 1000,
+      "eligibility_and_exclusions": "Full visual refit including the 200 inner-validation people. 2,545 slots each pass."
+    },
+    "joint": {
+      "n": 282,
+      "eligibility_and_exclusions": "Four pairs and both valid, visible waist edits. Of 294 attempted, 289 had both edits and seven of those lacked four pairs. No edited DXA."
+    },
+    "subset": {
+      "n": 65,
+      "eligibility_and_exclusions": "Within the joint sample, neither edit increased regional crossing count. New face pairs remain possible."
+    },
+    "complete_repair": {
+      "n": 180,
+      "eligibility_and_exclusions": "898 retained members. All qualified members kept, at least one reduction and at least 80% diversity retained per informative region. 114 eligible families excluded."
+    },
+    "partial_repair": {
+      "n": 78,
+      "eligibility_and_exclusions": "270 common members in partially repaired families. Separate from complete repair."
+    },
+    "movement": {
+      "n": 9,
+      "eligibility_and_exclusions": "26 common members with matched movement controls."
+    },
+    "meshes": {
+      "n": 1463,
+      "eligibility_and_exclusions": "All temporal representations, including the 300 originals. Counts refer to meshes unless restricted to originals."
+    },
+    "repair_members": {
+      "n": 898,
+      "eligibility_and_exclusions": "All members of the 180 complete repair families. Includes clean unchanged members."
+    },
+    "incomplete": {
+      "n": 17,
+      "eligibility_and_exclusions": "Temporal people lacking at least one of four operation pairs. All 17 remain in original MAE."
+    },
+    "NOMO": {
+      "n": 24,
+      "eligibility_and_exclusions": "All 24 held-out registered targets paired. The remaining 126 of the 150 supplied development donors."
+    },
+    "HBW": {
+      "n": 9,
+      "eligibility_and_exclusions": "Nine paired validation targets of ten. One lacked joint retention."
+    },
+    "direct": {
+      "n": 6,
+      "eligibility_and_exclusions": "All six external scans with both generators under direct conditioning."
+    },
+    "adjusted": {
+      "n": 5,
+      "eligibility_and_exclusions": "Five of six external scans with both methods on both inputs. One lacked an adjusted source-informed fit."
+    },
+    "common_arm": {
+      "n": 3,
+      "eligibility_and_exclusions": "Six attempted, five qualified, four retained per method, three paired. 14 matched meshes of 19 retained."
+    },
+    "pairs": {
+      "n": 4219,
+      "eligibility_and_exclusions": "Disjoint same-sex pairs among 9,953 adults. 8,438 matched, 1,515 unmatched. Calipers 2 cm height, 3 cm waist, 2 cm arm girth and 5 years."
+    },
+    "below": {
+      "n": 298,
+      "eligibility_and_exclusions": "Measured weight at most 300 lb, excluding two."
+    },
+    "above": {
+      "n": 2,
+      "eligibility_and_exclusions": "Measured weight over 300 lb, excluding 298."
+    },
+    "bmi35": {
+      "n": 49,
+      "eligibility_and_exclusions": "All originals at BMI ≥35 kg/m²."
+    },
+    "waist120": {
+      "n": 25,
+      "eligibility_and_exclusions": "All originals at waist ≥120 cm."
+    },
+    "illustrations": {
+      "n": null,
+      "eligibility_and_exclusions": "Selected examples only. No denominator or inferential claim."
+    },
+    "BMI1": {
+      "n": 100,
+      "eligibility_and_exclusions": "All temporal originals in BMI <25 kg/m². No family restriction."
+    },
+    "BMI1_I4": {
+      "n": 97,
+      "eligibility_and_exclusions": "BMI <25 kg/m² with four operations. 388 pairs. 3 of 100 excluded."
+    },
+    "BMI2": {
+      "n": 100,
+      "eligibility_and_exclusions": "All temporal originals in BMI 25–<30 kg/m². No family restriction."
+    },
+    "BMI2_I4": {
+      "n": 100,
+      "eligibility_and_exclusions": "BMI 25–<30 kg/m² with four operations. 400 pairs. 0 of 100 excluded."
+    },
+    "BMI3": {
+      "n": 100,
+      "eligibility_and_exclusions": "All temporal originals in BMI ≥30 kg/m². No family restriction."
+    },
+    "BMI3_I4": {
+      "n": 86,
+      "eligibility_and_exclusions": "BMI ≥30 kg/m² with four operations. 344 pairs. 14 of 100 excluded."
+    }
+  },
+  "scores": {
+    "range": {
+      "formula": "max(f) − min(f)",
+      "units": "pp"
+    },
+    "original": {
+      "formula": "|o − y|",
+      "units": "pp"
+    },
+    "member": {
+      "formula": "mean(|f − y|)",
+      "units": "pp"
+    },
+    "centre": {
+      "formula": "|mean(f) − y|",
+      "units": "pp"
+    },
+    "centre_mse": {
+      "formula": "(mean(f) − y)²",
+      "units": "pp²"
+    },
+    "variance": {
+      "formula": "mean((f − mean(f))²) over the finite family",
+      "units": "pp²"
+    },
+    "member_mse": {
+      "formula": "mean((f − y)²) = centre_mse + variance",
+      "units": "pp²"
+    },
+    "gain": {
+      "formula": "member − centre within method",
+      "units": "pp"
+    },
+    "accuracy": {
+      "formula": "e = o − y. MAE = mean(|e|), RMSE = sqrt(mean(e²)), bias = mean(e), R² = 1 − sum(e²)/sum((y − mean(y))²)",
+      "units": "pp except dimensionless R²"
+    },
+    "historical_range": {
+      "formula": "Mean family range for each objective. Maximum family range for M2 only.",
+      "units": "pp"
+    },
+    "passes": {
+      "formula": "Selected pass at minimum validation MAE within the chosen setting",
+      "units": "training passes"
+    },
+    "budget": {
+      "formula": "Successful optimiser steps and selected M2 penalty weight",
+      "units": "steps and dimensionless weight"
+    },
+    "shift": {
+      "formula": "|alternative prediction − anchor prediction| in fold omitting that operation",
+      "units": "pp"
+    },
+    "seen": {
+      "formula": "For each operation, average the same absolute shift in the other three folds, each omitting a different operation.",
+      "units": "pp"
+    },
+    "gap": {
+      "formula": "shift − seen within method. Report (shift − seen) for M2 minus (shift − seen) for M1.",
+      "units": "pp"
+    },
+    "relative_shift": {
+      "formula": "100 × (1 − mean shift M2 / mean shift M1), repeated within each paired draw",
+      "units": "% reduction"
+    },
+    "relative_range": {
+      "formula": "100 × (1 − mean range M2 / mean range M1)",
+      "units": "% reduction"
+    },
+    "sd": {
+      "formula": "Population SD of original predictions across 300 for each fit, then mean across fits",
+      "units": "pp"
+    },
+    "overlap": {
+      "formula": "Median fraction of changed pixels also changed by another operation for that person",
+      "units": "%"
+    },
+    "cell_count": {
+      "formula": "Count negative diagonal shift contrasts and positive original MAE contrasts. Summarise fold means per seed separately.",
+      "units": "cells and seeds"
+    },
+    "coverage": {
+      "formula": "Counts with four pairs, any eligible family and complete repair among intended people",
+      "units": "people"
+    },
+    "schedule": {
+      "formula": "People, batches and batches with at least one eligible family per pass",
+      "units": "counts"
+    },
+    "slope": {
+      "formula": "(prediction plus − prediction minus) / achieved waist span",
+      "units": "pp/cm"
+    },
+    "magnitude": {
+      "formula": "|slope| before averaging fits and folds",
+      "units": "pp/cm"
+    },
+    "crossings": {
+      "formula": "Count anchors with crossings, increases and newly involved face pairs by direction. Union of both directions requires joint records.",
+      "units": "people"
+    },
+    "displacement": {
+      "formula": "Median XOR pixel count and area-weighted surface RMS. Compare operation to edit span. Match ratios within [0.5, 2] on both scales.",
+      "units": "pixels, mm and comparisons"
+    },
+    "first": {
+      "formula": "d for first retained member in generation order",
+      "units": "mm"
+    },
+    "mean_surface": {
+      "formula": "Mean d over first common K retained per method within person",
+      "units": "mm"
+    },
+    "oracle": {
+      "formula": "Minimum d over first common K per method, selected using withheld distances",
+      "units": "mm"
+    },
+    "arm": {
+      "formula": "Mean direction-matched right upper-arm error or symmetric torso error within first common K",
+      "units": "mm"
+    },
+    "arm_residual": {
+      "formula": "Mean |achieved arm girth − target arm girth| over first common K, then mean across paired people",
+      "units": "cm"
+    },
+    "regional": {
+      "formula": "Count meshes with strict regional arm–torso crossings, including a separate original count. Exclude shared edges or vertices.",
+      "units": "meshes or originals"
+    },
+    "xor": {
+      "formula": "Count members with at least one changed pixel and take the median XOR pixel count across all retained members, separately by view.",
+      "units": "members and pixels"
+    },
+    "attrition": {
+      "formula": "Count grade C originals and take the median recorded BMI and waist among people without all four pairs.",
+      "units": "people, kg/m² and cm"
+    },
+    "slots": {
+      "formula": "Four intended operations per person. Count available pairs. Exclude slots lacking anchors or failing duplicate or descriptor checks.",
+      "units": "operation slots"
+    },
+    "pair_median": {
+      "formula": "Median |DXA a − DXA b| over fixed matched pairs",
+      "units": "pp"
+    },
+    "schematic": {
+      "formula": "Study design and selected sample sizes",
+      "units": "people"
+    },
+    "panel": {
+      "formula": "Illustrative rendered panels",
+      "units": "none"
+    }
+  },
+  "operations": {
+    "none": "No operation resampling or omission.",
+    "family": "Score the complete eligible finite family as available. Hold membership fixed.",
+    "omission": "Four fixed folds. Each omits one operation. Use the qualified original or designated qualified repair as anchor, then the first retained alternative in generation order. Include identical inputs. Average fixed operations per person and seed unless reporting a single operation. For original MAE, average the four fold losses.",
+    "waist": "Four fixed omissions and the same frozen initial three seeds. Use the achieved plus-minus span and fixed operations.",
+    "surface": "Keep generation order. K is the smaller retained count for a person across the methods compared. Both use crossing-aware generation. Compare the first member, first K mean and oracle minimum separately.",
+    "texel": "Match the first K retained within person across the two procedures for direct analysis, or all four method-by-input cells for common support.",
+    "arm": "First common K per person for the common-arm procedure. Equal person weights.",
+    "repair": "Keep the same members and weights for the two geometry states. Compare repaired minus original, or movement control minus repaired."
+  },
+  "uncertainty": {
+    "none": {
+      "unit": "no interval for this quantity",
+      "stream": null,
+      "draws": 0,
+      "rng": null,
+      "quantiles": null,
+      "quantile_method": null,
+      "order": null
+    },
+    "matched": {
+      "unit": "people crossed with paired training seeds",
+      "stream": 2026110111,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "omission": {
+      "unit": "people crossed with paired training seeds",
+      "stream": 2026121201,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "subgroup": {
+      "unit": "people crossed with paired training seeds",
+      "stream": 2026121202,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "fixed": {
+      "unit": "paired people only",
+      "stream": 2026121203,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "reference300": {
+      "unit": "paired people only",
+      "stream": 2026110111,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "saved numerical F2 order"
+    },
+    "reference294": {
+      "unit": "paired people only",
+      "stream": 2026121201,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "waist": {
+      "unit": "people crossed with paired training seeds",
+      "stream": 2026121201,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "repair": {
+      "unit": "people crossed with paired training seeds",
+      "stream": 2026121001,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "surface": {
+      "unit": "paired people only",
+      "stream": 2026121003,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "within protocol, sorted person for first retained and sorted fold then person for first common K summaries"
+    },
+    "external": {
+      "unit": "paired people only",
+      "stream": 2026121004,
+      "draws": 5000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order"
+    },
+    "pairs": {
+      "unit": "disjoint fixed pairs",
+      "stream": 20261023,
+      "draws": 1000,
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "saved greedy matching order. Resample pairs without rematching"
+    },
+    "extension": {
+      "unit": "people crossed with paired training seeds",
+      "stream": 2026121201,
+      "draws": [
+        50000,
+        500000
+      ],
+      "rng": "NumPy PCG64",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "order": "lexical person order, continuing the identical 5,000-draw prefix without restarting"
+    }
+  },
+  "analyses": {
+    "matched": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "family",
+      "uncertainty": "matched",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "augmentation": {
+      "study": "SC-REANALYSIS-01-v1",
+      "contrast": "M1 minus M0 exposure",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "family",
+      "uncertainty": "matched",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "descriptive_gain": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "Within each method",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "family",
+      "uncertainty": "none",
+      "status": "derived from archived means",
+      "boundary": "aggregate"
+    },
+    "relative_range": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "Positive means lower range with M2",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Take the ratio after aggregation.",
+      "operation_policy": "family",
+      "uncertainty": "none",
+      "status": "derived from archived means",
+      "boundary": "aggregate"
+    },
+    "direct": {
+      "study": "VALIDATION11",
+      "contrast": "Separate levels",
+      "seed_policy": "Fixed formula, mean or tree predictor",
+      "averaging_order": "One prediction per person, then population metrics.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "ensemble": {
+      "study": "VALIDATION11",
+      "contrast": "Separate levels",
+      "seed_policy": "Three fixed fits per network",
+      "averaging_order": "Mean predictions over three fixed fits per representation before scoring. Weight people equally.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "fixed": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Three fixed fits per method. Pair people only.",
+      "averaging_order": "Mean predictions over three fixed fits per representation before scoring. Weight people equally.",
+      "operation_policy": "family",
+      "uncertainty": "fixed",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "F2_300": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "Matched frontal M2 minus direct MLP (F2)",
+      "seed_policy": "Fixed ensembles. No cross-model seed pairing.",
+      "averaging_order": "Mean predictions over three fixed fits per representation before scoring. Weight people equally. F2 constant across reconstructions.",
+      "operation_policy": "none",
+      "uncertainty": "reference300",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "F2_294": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "Matched frontal M2 minus direct MLP (F2)",
+      "seed_policy": "Fixed ensembles. No cross-model seed pairing.",
+      "averaging_order": "Mean predictions over three fixed fits per representation before scoring. Weight people equally. F2 constant across reconstructions.",
+      "operation_policy": "family",
+      "uncertainty": "reference294",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "historical": {
+      "study": "ROBUSTNESS07",
+      "contrast": "Separate levels in M0 / M1 / M2 order",
+      "seed_policy": "Three fixed fits per model",
+      "averaging_order": "Mean predictions over three fixed fits per representation before scoring. Weight people equally. Use the objective-specific selected durations.",
+      "operation_policy": "family",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "historical_MLP": {
+      "study": "SC-REANALYSIS-01-v1",
+      "contrast": "Historical multiview CNN M2 minus F2",
+      "seed_policy": "Separate fixed ensembles",
+      "averaging_order": "Mean predictions over three fixed fits per representation before scoring. Weight people equally.",
+      "operation_policy": "none",
+      "uncertainty": "reference300",
+      "status": "archived retrospective selection",
+      "boundary": "private"
+    },
+    "expanded": {
+      "study": "F5",
+      "contrast": "Eight-input MLP trained on 5,445 minus F2 trained on 1,000",
+      "seed_policy": "Separate fixed ensembles",
+      "averaging_order": "Score saved ensemble predictions on the same 300 originals. Average paired errors.",
+      "operation_policy": "none",
+      "uncertainty": "reference300",
+      "status": "archived",
+      "boundary": "private"
+    },
+    "Lee": {
+      "study": "Lee2017",
+      "contrast": "Separate levels",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Apply the published equation then average absolute errors within weight strata.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "private"
+    },
+    "validation": {
+      "study": "ROBUSTNESS07",
+      "contrast": "Separate levels",
+      "seed_policy": "Development seed 1729 only",
+      "averaging_order": "Score each validation person before averaging at passes 16 and 22.",
+      "operation_policy": "family",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "training": {
+      "study": "SC-REVISION-EVIDENCE-01-v1",
+      "contrast": "Matched frontal schedule",
+      "seed_policy": "First 3",
+      "averaging_order": "Count passes and batches separately by seed.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "settings": {
+      "study": "SC-REVISION-EVIDENCE-01-v1",
+      "contrast": "Separate levels",
+      "seed_policy": "Selection at seed 1729. Three refits.",
+      "averaging_order": "Read the chosen pass, or the shared update count and M2 weight.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "revised": {
+      "study": "EXP10_revised_objective_BF16",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Equal updates within model. The alternative variance penalty in Equation 3 includes all sampled representations during training.",
+      "operation_policy": "family",
+      "uncertainty": "matched",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "historical_omission": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "omission",
+      "uncertainty": "omission",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "additional_omission": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, last 7",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "omission",
+      "uncertainty": "omission",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "pooled_omission": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, all 10",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "omission",
+      "uncertainty": "omission",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "reduction": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "Positive means lower omitted shift with M2",
+      "seed_policy": "Methods paired on identical people and training seed positions, all 10",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Take ratio of method means, never person ratios.",
+      "operation_policy": "omission",
+      "uncertainty": "omission",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "extension": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1 for MAE and shift. Positive percentage means less shift with M2.",
+      "seed_policy": "Methods paired on identical people and training seed positions, all 10",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Recalculate relative reduction within draw. Keep the first 5,000 results as primary.",
+      "operation_policy": "omission",
+      "uncertainty": "extension",
+      "status": "retrospective sensitivity",
+      "boundary": "sensitivity"
+    },
+    "directions": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, all 10",
+      "averaging_order": "Average people separately in each of four folds and ten seeds. Cells are dependent.",
+      "operation_policy": "omission",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "sd": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "Separate levels",
+      "seed_policy": "Ten seeds, four folds each",
+      "averaging_order": "Compute within fit then average across 40 fits per method.",
+      "operation_policy": "omission",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "private"
+    },
+    "overlap": {
+      "study": "SC-DIRECTION-TRANSFER-01-v1",
+      "contrast": "Operation versus union of other three",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Median across 1,132 anchor-to-alternative pairs.",
+      "operation_policy": "omission",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "BMI_matched": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Within each BMI band.",
+      "operation_policy": "none",
+      "uncertainty": "subgroup",
+      "status": "archived exploratory",
+      "boundary": "aggregate"
+    },
+    "BMI_omission": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, all 10",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Within each BMI band.",
+      "operation_policy": "omission",
+      "uncertainty": "subgroup",
+      "status": "archived exploratory",
+      "boundary": "aggregate"
+    },
+    "BMI_early": {
+      "study": "SC-DIRECTION-REPLICATION-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Within each BMI band.",
+      "operation_policy": "omission",
+      "uncertainty": "subgroup",
+      "status": "archived exploratory",
+      "boundary": "aggregate"
+    },
+    "coverage": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "Separate levels",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Count people, no score averaging.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived descriptive",
+      "boundary": "aggregate"
+    },
+    "missingness": {
+      "study": "SC-REVIEW-REANALYSIS-01-v1",
+      "contrast": "Descriptive availability",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Count intended and available slots separately. Use equal person weights for body-size summaries.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived descriptive",
+      "boundary": "private"
+    },
+    "geometry": {
+      "study": "SC-GEOMETRY-01-v1",
+      "contrast": "Descriptive counts and changes",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Summarise each mesh once for each screen or camera view.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived descriptive",
+      "boundary": "private"
+    },
+    "waist": {
+      "study": "SC-SELECTIVITY-01-v1",
+      "contrast": "M2 minus M1",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally.",
+      "operation_policy": "waist",
+      "uncertainty": "waist",
+      "status": "archived unlabelled response",
+      "boundary": "aggregate"
+    },
+    "waist_direct": {
+      "study": "SC-SELECTIVITY-01-v1",
+      "contrast": "Direct MLP context",
+      "seed_policy": "Fixed F2 ensemble",
+      "averaging_order": "Add achieved mesh changes to recorded waist. Ensemble before slope. Average absolute slopes over people.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived unlabelled response",
+      "boundary": "private"
+    },
+    "waist_geometry": {
+      "study": "SC-SELECTIVITY-01-v1",
+      "contrast": "Descriptive geometry",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Use the stated person or displacement denominator.",
+      "operation_policy": "waist",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "repair": {
+      "study": "SC-REVISION-EVIDENCE-01-v1",
+      "contrast": "Change in M2 minus M1, or M1 minus M0 exposure, across geometry states",
+      "seed_policy": "Methods paired on identical people and training seed positions, first 3",
+      "averaging_order": "Score each fit separately. Reduce within person then average people and seeds equally. Take second-state contrast minus first-state contrast.",
+      "operation_policy": "repair",
+      "uncertainty": "repair",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "surface": {
+      "study": "SC-REVISION-EVIDENCE-01-v1",
+      "contrast": "Source-informed minus descriptor",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Reduce per method and person. Average matched differences equally across people.",
+      "operation_policy": "surface",
+      "uncertainty": "surface",
+      "status": "archived",
+      "boundary": "aggregate"
+    },
+    "texel": {
+      "study": "SC-REVISION-EVIDENCE-01-v1",
+      "contrast": "Source-informed minus descriptor",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Average candidate errors per person first. Weight people equally.",
+      "operation_policy": "texel",
+      "uncertainty": "external",
+      "status": "archived",
+      "boundary": "private"
+    },
+    "arm": {
+      "study": "SC-SHAPE-COMMON-ARM-01-v1",
+      "contrast": "Source-informed minus descriptor",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Average candidate errors per person before taking the mean paired difference.",
+      "operation_policy": "arm",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "private"
+    },
+    "pairs": {
+      "study": "EXP08",
+      "contrast": "Absolute within-pair difference",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Greedy shortest admissible edges first. Median of the fixed pair scores.",
+      "operation_policy": "none",
+      "uncertainty": "pairs",
+      "status": "archived",
+      "boundary": "private"
+    },
+    "design": {
+      "study": "Study design",
+      "contrast": "No contrast",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Fixed coordinates and labels.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "design"
+    },
+    "illustration": {
+      "study": "Private display",
+      "contrast": "No contrast",
+      "seed_policy": "No training seeds resampled.",
+      "averaging_order": "Illustrative rendering only.",
+      "operation_policy": "none",
+      "uncertainty": "none",
+      "status": "archived",
+      "boundary": "display"
+    }
+  },
+  "endpoints": [
+    {
+      "display": "Table 1",
+      "row": "Prediction range",
+      "analysis_id": "matched",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "range_bf_pp / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1"
+    },
+    {
+      "display": "Table 1",
+      "row": "Original MAE, all",
+      "analysis_id": "matched",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "original_abs_error_bf_pp / n=300 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1 and Figure 3"
+    },
+    {
+      "display": "Table 1",
+      "row": "Original MAE, families",
+      "analysis_id": "matched",
+      "score": "original",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "original_abs_error_bf_pp / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1 and Figure 3"
+    },
+    {
+      "display": "Table 1",
+      "row": "Mean of member errors",
+      "analysis_id": "matched",
+      "score": "member",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "family_mae_bf_pp / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1 and Figure 3"
+    },
+    {
+      "display": "Table 1",
+      "row": "Error of family mean",
+      "analysis_id": "matched",
+      "score": "centre",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "centre_mae_bf_pp / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1 and Figure 3"
+    },
+    {
+      "display": "Table 1",
+      "row": "MSE of family mean (pp²)",
+      "analysis_id": "matched",
+      "score": "centre_mse",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "family_centre_mse_bf_pp2 / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1"
+    },
+    {
+      "display": "Table 1",
+      "row": "Within-family variance (pp²)",
+      "analysis_id": "matched",
+      "score": "variance",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "within_variance_bf_pp2 / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1"
+    },
+    {
+      "display": "Table 1",
+      "row": "Mean member MSE (pp²)",
+      "analysis_id": "matched",
+      "score": "member_mse",
+      "population": "families",
+      "sources": [
+        "review.overall",
+        "revision.accuracy_contrasts"
+      ],
+      "select": "family_mse_bf_pp2 / n=294 / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Table 1"
+    },
+    {
+      "display": "Table 2",
+      "row": "Sex-group mean",
+      "analysis_id": "direct",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "recorded_sex_mean_1000",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Relative fat mass",
+      "analysis_id": "direct",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "RFM_published",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Lee, Eq. 2",
+      "analysis_id": "direct",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "Lee2017_equation2_direct_percent_additional_information",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Deurenberg",
+      "analysis_id": "direct",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "Deurenberg1991_additional_information",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Boosted trees",
+      "analysis_id": "direct",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "F2_HGB_1000_fixed_historical_grid_setting",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Numerical MLP",
+      "analysis_id": "ensemble",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "F2_MLP_1000_frozen_ensemble",
+      "coverage": "included",
+      "current": "§5 fixed ensembles, MAE only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Frontal M0",
+      "analysis_id": "ensemble",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.AUDIT3_STATS_ENSEMBLES"
+      ],
+      "select": "M0_exposure",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Frontal M1",
+      "analysis_id": "ensemble",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.AUDIT3_STATS_ENSEMBLES"
+      ],
+      "select": "M1",
+      "coverage": "included",
+      "current": "§5 fixed ensembles, MAE only"
+    },
+    {
+      "display": "Table 2",
+      "row": "Frontal M2",
+      "analysis_id": "ensemble",
+      "score": "accuracy",
+      "population": "all",
+      "sources": [
+        "aggregate.AUDIT3_STATS_ENSEMBLES"
+      ],
+      "select": "M2",
+      "coverage": "included",
+      "current": "§5 fixed ensembles, MAE only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Frontal CNN",
+      "analysis_id": "settings",
+      "score": "passes",
+      "population": "validation",
+      "sources": [
+        "revision.visual_selection"
+      ],
+      "select": "cnn_frontal / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Frontal CNN",
+      "analysis_id": "historical",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "aggregate.robustness07_ensemble"
+      ],
+      "select": "cnn_frontal / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Frontal CNN",
+      "analysis_id": "historical",
+      "score": "historical_range",
+      "population": "families",
+      "sources": [
+        "aggregate.robustness07_ensemble",
+        "aggregate.SAVED_DISTRIBUTION_SUBGROUP_AGGREGATES"
+      ],
+      "select": "cnn_frontal / max_range for visual_robustness, all, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Multiview CNN",
+      "analysis_id": "settings",
+      "score": "passes",
+      "population": "validation",
+      "sources": [
+        "revision.visual_selection"
+      ],
+      "select": "cnn_multiview / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Multiview CNN",
+      "analysis_id": "historical",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "aggregate.robustness07_ensemble"
+      ],
+      "select": "cnn_multiview / M0, M1, M2",
+      "coverage": "included",
+      "current": "§5 historical multiview M2, MAE only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Multiview CNN",
+      "analysis_id": "historical",
+      "score": "historical_range",
+      "population": "families",
+      "sources": [
+        "aggregate.robustness07_ensemble",
+        "aggregate.SAVED_DISTRIBUTION_SUBGROUP_AGGREGATES"
+      ],
+      "select": "cnn_multiview / max_range for visual_robustness, all, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Frontal DeiT",
+      "analysis_id": "settings",
+      "score": "passes",
+      "population": "validation",
+      "sources": [
+        "revision.visual_selection"
+      ],
+      "select": "deit_frontal / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Frontal DeiT",
+      "analysis_id": "historical",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "aggregate.robustness07_ensemble"
+      ],
+      "select": "deit_frontal / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Frontal DeiT",
+      "analysis_id": "historical",
+      "score": "historical_range",
+      "population": "families",
+      "sources": [
+        "aggregate.robustness07_ensemble",
+        "aggregate.SAVED_DISTRIBUTION_SUBGROUP_AGGREGATES"
+      ],
+      "select": "deit_frontal / max_range for visual_robustness, all, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Multiview DeiT",
+      "analysis_id": "settings",
+      "score": "passes",
+      "population": "validation",
+      "sources": [
+        "revision.visual_selection"
+      ],
+      "select": "deit_multiview / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Multiview DeiT",
+      "analysis_id": "historical",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "aggregate.robustness07_ensemble"
+      ],
+      "select": "deit_multiview / M0, M1, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 3",
+      "row": "Multiview DeiT",
+      "analysis_id": "historical",
+      "score": "historical_range",
+      "population": "families",
+      "sources": [
+        "aggregate.robustness07_ensemble",
+        "aggregate.SAVED_DISTRIBUTION_SUBGROUP_AGGREGATES"
+      ],
+      "select": "deit_multiview / max_range for visual_robustness, all, M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Frontal CNN",
+      "analysis_id": "settings",
+      "score": "budget",
+      "population": "development",
+      "sources": [
+        "revision.equation3_corrected"
+      ],
+      "select": "cnn_frontal / updates and lambda_M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Frontal CNN",
+      "analysis_id": "revised",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "cnn_frontal / original_body_MAE",
+      "coverage": "included",
+      "current": "§5 alternative loss, interval interpretation only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Frontal CNN",
+      "analysis_id": "revised",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "cnn_frontal / qualified_family_mean_range",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Multiview CNN",
+      "analysis_id": "settings",
+      "score": "budget",
+      "population": "development",
+      "sources": [
+        "revision.equation3_corrected"
+      ],
+      "select": "cnn_multiview / updates and lambda_M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Multiview CNN",
+      "analysis_id": "revised",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "cnn_multiview / original_body_MAE",
+      "coverage": "included",
+      "current": "§5 alternative loss, interval interpretation only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Multiview CNN",
+      "analysis_id": "revised",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "cnn_multiview / qualified_family_mean_range",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Frontal DeiT",
+      "analysis_id": "settings",
+      "score": "budget",
+      "population": "development",
+      "sources": [
+        "revision.equation3_corrected"
+      ],
+      "select": "deit_frontal / updates and lambda_M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Frontal DeiT",
+      "analysis_id": "revised",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "deit_frontal / original_body_MAE",
+      "coverage": "included",
+      "current": "§5 alternative loss, interval interpretation only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Frontal DeiT",
+      "analysis_id": "revised",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "deit_frontal / qualified_family_mean_range",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Multiview DeiT",
+      "analysis_id": "settings",
+      "score": "budget",
+      "population": "development",
+      "sources": [
+        "revision.equation3_corrected"
+      ],
+      "select": "deit_multiview / updates and lambda_M2",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Multiview DeiT",
+      "analysis_id": "revised",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "deit_multiview / original_body_MAE",
+      "coverage": "included",
+      "current": "§5 alternative loss, interval interpretation only"
+    },
+    {
+      "display": "Table 4",
+      "row": "Multiview DeiT",
+      "analysis_id": "revised",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "revision.equation3_aggregate",
+        "revision.equation3_corrected"
+      ],
+      "select": "deit_multiview / qualified_family_mean_range",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 5",
+      "row": "First 3 / Omitted shift / 283",
+      "analysis_id": "historical_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "historical / excluded_shift / I4",
+      "coverage": "included",
+      "current": "§6 withheld shifts by seed set or available cases"
+    },
+    {
+      "display": "Table 5",
+      "row": "First 3 / Original MAE / 300",
+      "analysis_id": "historical_omission",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "historical / original_MAE / all",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 5",
+      "row": "First 3 / Original MAE / 283",
+      "analysis_id": "historical_omission",
+      "score": "original",
+      "population": "I4",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "historical / original_MAE / I4",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 5",
+      "row": "Added 7 / Omitted shift / 283",
+      "analysis_id": "additional_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "additional / excluded_shift / I4",
+      "coverage": "included",
+      "current": "§6 withheld shifts by seed set or available cases"
+    },
+    {
+      "display": "Table 5",
+      "row": "Added 7 / Original MAE / 300",
+      "analysis_id": "additional_omission",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "additional / original_MAE / all",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 5",
+      "row": "Added 7 / Original MAE / 283",
+      "analysis_id": "additional_omission",
+      "score": "original",
+      "population": "I4",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "additional / original_MAE / I4",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 5",
+      "row": "All 10 / Omitted shift / 283",
+      "analysis_id": "pooled_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "pooled / excluded_shift / I4",
+      "coverage": "included",
+      "current": "Table 2"
+    },
+    {
+      "display": "Table 5",
+      "row": "All 10 / Original MAE / 300",
+      "analysis_id": "pooled_omission",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "pooled / original_MAE / all",
+      "coverage": "included",
+      "current": "§6 original error and resampling"
+    },
+    {
+      "display": "Table 5",
+      "row": "All 10 / Original MAE / 283",
+      "analysis_id": "pooled_omission",
+      "score": "original",
+      "population": "I4",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "pooled / original_MAE / I4",
+      "coverage": "included",
+      "current": "§6 original error and resampling"
+    },
+    {
+      "display": "Table 5",
+      "row": "All 10 / Available shift / 294",
+      "analysis_id": "pooled_omission",
+      "score": "shift",
+      "population": "available",
+      "sources": [
+        "omission.main_outcomes"
+      ],
+      "select": "pooled / excluded_shift / available",
+      "coverage": "included",
+      "current": "§6 withheld shifts by seed set or available cases"
+    },
+    {
+      "display": "Table 6",
+      "row": "<25",
+      "analysis_id": "BMI_matched",
+      "score": "original",
+      "population": "BMI1",
+      "sources": [
+        "review.bmi_contrasts"
+      ],
+      "select": "all_accuracy / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "<25",
+      "analysis_id": "BMI_omission",
+      "score": "original",
+      "population": "BMI1",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "pooled / mean_individual_fit_loss / all / original_MAE",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "<25",
+      "analysis_id": "BMI_omission",
+      "score": "shift",
+      "population": "BMI1_I4",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "pooled / mean_individual_fit_loss / I4 / excluded_shift",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "<25",
+      "analysis_id": "coverage",
+      "score": "coverage",
+      "population": "BMI1",
+      "sources": [
+        "review.availability"
+      ],
+      "select": "bmi3 / four_operations, any_family, complete_repair",
+      "coverage": "included",
+      "current": "§7 families meeting all regional crossing-reduction criteria"
+    },
+    {
+      "display": "Table 6",
+      "row": "25–<30",
+      "analysis_id": "BMI_matched",
+      "score": "original",
+      "population": "BMI2",
+      "sources": [
+        "review.bmi_contrasts"
+      ],
+      "select": "all_accuracy / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "25–<30",
+      "analysis_id": "BMI_omission",
+      "score": "original",
+      "population": "BMI2",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "pooled / mean_individual_fit_loss / all / original_MAE",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "25–<30",
+      "analysis_id": "BMI_omission",
+      "score": "shift",
+      "population": "BMI2_I4",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "pooled / mean_individual_fit_loss / I4 / excluded_shift",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "25–<30",
+      "analysis_id": "coverage",
+      "score": "coverage",
+      "population": "BMI2",
+      "sources": [
+        "review.availability"
+      ],
+      "select": "bmi3 / four_operations, any_family, complete_repair",
+      "coverage": "included",
+      "current": "§7 families meeting all regional crossing-reduction criteria"
+    },
+    {
+      "display": "Table 6",
+      "row": "≥30",
+      "analysis_id": "BMI_matched",
+      "score": "original",
+      "population": "BMI3",
+      "sources": [
+        "review.bmi_contrasts"
+      ],
+      "select": "all_accuracy / crossed_people_seeds",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "≥30",
+      "analysis_id": "BMI_omission",
+      "score": "original",
+      "population": "BMI3",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "pooled / mean_individual_fit_loss / all / original_MAE",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "≥30",
+      "analysis_id": "BMI_omission",
+      "score": "shift",
+      "population": "BMI3_I4",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "pooled / mean_individual_fit_loss / I4 / excluded_shift",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 6",
+      "row": "≥30",
+      "analysis_id": "coverage",
+      "score": "coverage",
+      "population": "BMI3",
+      "sources": [
+        "review.availability"
+      ],
+      "select": "bmi3 / four_operations, any_family, complete_repair",
+      "coverage": "included",
+      "current": "§7 families meeting all regional crossing-reduction criteria"
+    },
+    {
+      "display": "Table 7",
+      "row": "NOMO (24)",
+      "analysis_id": "surface",
+      "score": "first",
+      "population": "NOMO",
+      "sources": [
+        "revision.model_space_comparisons"
+      ],
+      "select": "nomo / first_retained",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 7",
+      "row": "NOMO (24)",
+      "analysis_id": "surface",
+      "score": "mean_surface",
+      "population": "NOMO",
+      "sources": [
+        "revision.model_space_comparisons"
+      ],
+      "select": "nomo / coverage_full_mean_mean_mm",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 7",
+      "row": "NOMO (24)",
+      "analysis_id": "surface",
+      "score": "oracle",
+      "population": "NOMO",
+      "sources": [
+        "revision.model_space_comparisons"
+      ],
+      "select": "nomo / coverage_full_mean_best_mm",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 7",
+      "row": "HBW (9)",
+      "analysis_id": "surface",
+      "score": "first",
+      "population": "HBW",
+      "sources": [
+        "revision.model_space_comparisons"
+      ],
+      "select": "hbw / first_retained",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 7",
+      "row": "HBW (9)",
+      "analysis_id": "surface",
+      "score": "mean_surface",
+      "population": "HBW",
+      "sources": [
+        "revision.model_space_comparisons"
+      ],
+      "select": "hbw / coverage_full_mean_mean_mm",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Table 7",
+      "row": "HBW (9)",
+      "analysis_id": "surface",
+      "score": "oracle",
+      "population": "HBW",
+      "sources": [
+        "revision.model_space_comparisons"
+      ],
+      "select": "hbw / coverage_full_mean_best_mm",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "Figure 1",
+      "row": "Inputs and two prediction routes",
+      "analysis_id": "design",
+      "score": "schematic",
+      "population": "development",
+      "sources": [
+        "plot",
+        "cohort"
+      ],
+      "select": "overview / 1,000 development and 300 evaluation",
+      "coverage": "included",
+      "current": "Figure 1, prediction routes"
+    },
+    {
+      "display": "Figure 2",
+      "row": "Original and alternative",
+      "analysis_id": "illustration",
+      "score": "panel",
+      "population": "illustrations",
+      "sources": [],
+      "outside_package": "Original rendered panels and display inputs",
+      "coverage": "protocol_only",
+      "current": "Figure 2, panel excluded"
+    },
+    {
+      "display": "Figure 3",
+      "row": "R_visible",
+      "analysis_id": "waist",
+      "score": "shift",
+      "population": "joint",
+      "sources": [
+        "waist.profiles",
+        "plot"
+      ],
+      "select": "R_visible / nuisance / values at three decimal places",
+      "coverage": "included",
+      "current": "§7 waist response, contrasts only"
+    },
+    {
+      "display": "Figure 3",
+      "row": "R_visible",
+      "analysis_id": "waist",
+      "score": "magnitude",
+      "population": "joint",
+      "sources": [
+        "waist.profiles",
+        "plot"
+      ],
+      "select": "R_visible / absolute_slope / values at three decimal places",
+      "coverage": "included",
+      "current": "§7 waist response, contrasts only"
+    },
+    {
+      "display": "Figure 3",
+      "row": "R_nonincreasing",
+      "analysis_id": "waist",
+      "score": "shift",
+      "population": "subset",
+      "sources": [
+        "waist.profiles",
+        "plot"
+      ],
+      "select": "R_nonincreasing / nuisance / values at three decimal places",
+      "coverage": "included",
+      "current": "§7 waist response, contrasts only"
+    },
+    {
+      "display": "Figure 3",
+      "row": "R_nonincreasing",
+      "analysis_id": "waist",
+      "score": "magnitude",
+      "population": "subset",
+      "sources": [
+        "waist.profiles",
+        "plot"
+      ],
+      "select": "R_nonincreasing / absolute_slope / values at three decimal places",
+      "coverage": "included",
+      "current": "§7 waist response, contrasts only"
+    },
+    {
+      "display": "Figure 4",
+      "row": "Frontal change examples",
+      "analysis_id": "illustration",
+      "score": "panel",
+      "population": "illustrations",
+      "sources": [
+        "revision.repair_distributions"
+      ],
+      "select": "frontal / xor counts only",
+      "outside_package": "Original rendered panels and display inputs",
+      "coverage": "partial",
+      "current": "Archive only"
+    },
+    {
+      "display": "§3.3",
+      "row": "Operation availability",
+      "analysis_id": "missingness",
+      "score": "slots",
+      "population": "all",
+      "sources": [
+        "review.slots"
+      ],
+      "select": "overall / evaluated_operations and missing_operations",
+      "outside_package": "Original qualification records for missingness reasons",
+      "coverage": "partial",
+      "current": "§3.3 family coverage"
+    },
+    {
+      "display": "§3.3",
+      "row": "Caliper matching",
+      "analysis_id": "pairs",
+      "score": "pair_median",
+      "population": "pairs",
+      "sources": [],
+      "outside_package": "Original pair membership and reference values",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§4.2",
+      "row": "Matched exposure",
+      "analysis_id": "training",
+      "score": "schedule",
+      "population": "development",
+      "sources": [
+        "revision.training_passes"
+      ],
+      "select": "66 passes across three seeds",
+      "coverage": "included",
+      "current": "§4.2 training and selection"
+    },
+    {
+      "display": "§4.2",
+      "row": "Checkpoint comparison",
+      "analysis_id": "validation",
+      "score": "original",
+      "population": "validation",
+      "sources": [
+        "review.selection"
+      ],
+      "select": "validation passes 16 and 22",
+      "coverage": "included",
+      "current": "§4.2 training and selection"
+    },
+    {
+      "display": "§4.2",
+      "row": "Checkpoint comparison",
+      "analysis_id": "validation",
+      "score": "range",
+      "population": "validation_families",
+      "sources": [
+        "review.selection"
+      ],
+      "select": "validation passes 16 and 22",
+      "coverage": "included",
+      "current": "§4.2 training and selection"
+    },
+    {
+      "display": "§5.1",
+      "row": "Exposure control",
+      "analysis_id": "augmentation",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "review.exposure_control"
+      ],
+      "select": "M1 minus M0_exposure / original",
+      "coverage": "included",
+      "current": "§5 M0 original MAE and M1 minus M0"
+    },
+    {
+      "display": "§5.1",
+      "row": "Exposure control",
+      "analysis_id": "augmentation",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "review.exposure_control"
+      ],
+      "select": "M1 minus M0_exposure / range",
+      "coverage": "included",
+      "current": "§5 contextual M0 level"
+    },
+    {
+      "display": "§5.1",
+      "row": "Family averaging",
+      "analysis_id": "descriptive_gain",
+      "score": "gain",
+      "population": "families",
+      "sources": [
+        "review.overall"
+      ],
+      "select": "family_mae_bf_pp minus centre_mae_bf_pp / crossed_people_seeds",
+      "coverage": "included",
+      "current": "§5 averaging and range"
+    },
+    {
+      "display": "§5.1",
+      "row": "Percentage reduction",
+      "analysis_id": "relative_range",
+      "score": "relative_range",
+      "population": "families",
+      "sources": [
+        "review.overall"
+      ],
+      "select": "range_bf_pp / eligible_families / crossed_people_seeds",
+      "coverage": "included",
+      "current": "§5 averaging and range"
+    },
+    {
+      "display": "§5.1",
+      "row": "Five members",
+      "analysis_id": "matched",
+      "score": "range",
+      "population": "five",
+      "sources": [
+        "review.overall"
+      ],
+      "select": "five_member_families / crossed_people_seeds",
+      "coverage": "included",
+      "current": "§5 range on five-member families"
+    },
+    {
+      "display": "§5.2",
+      "row": "Visual versus direct",
+      "analysis_id": "F2_300",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "review.fixed_numerical"
+      ],
+      "select": "M2-F2 / original_abs_error_bf_pp",
+      "coverage": "included",
+      "current": "§5 fixed ensembles, MAE only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Visual versus direct",
+      "analysis_id": "F2_294",
+      "score": "original",
+      "population": "families",
+      "sources": [
+        "review.fixed_numerical"
+      ],
+      "select": "M2-F2 / original_abs_error_bf_pp",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Visual versus direct",
+      "analysis_id": "F2_294",
+      "score": "member",
+      "population": "families",
+      "sources": [
+        "review.fixed_numerical"
+      ],
+      "select": "M2-F2 / family_mae_bf_pp",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Fixed visual",
+      "analysis_id": "fixed",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "review.overall"
+      ],
+      "select": "fixed_people_only / all_accuracy",
+      "coverage": "included",
+      "current": "§5 fixed ensembles, MAE only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Fixed visual",
+      "analysis_id": "fixed",
+      "score": "range",
+      "population": "families",
+      "sources": [
+        "review.overall"
+      ],
+      "select": "fixed_people_only / eligible_families",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Lee weight split",
+      "analysis_id": "Lee",
+      "score": "original",
+      "population": "below",
+      "sources": [],
+      "outside_package": "Original subgroup outcomes",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Lee weight split",
+      "analysis_id": "Lee",
+      "score": "original",
+      "population": "above",
+      "sources": [],
+      "outside_package": "Original subgroup outcomes",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§5.2",
+      "row": "Expanded inputs",
+      "analysis_id": "expanded",
+      "score": "original",
+      "population": "all",
+      "sources": [],
+      "outside_package": "Original expanded input benchmarks",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§5.3",
+      "row": "Retrospective minimum",
+      "analysis_id": "historical_MLP",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "aggregate.robustness07_ensemble",
+        "aggregate.VALIDATION11_BASELINES"
+      ],
+      "select": "levels only",
+      "outside_package": "Original paired predictions for uncertainty",
+      "coverage": "partial",
+      "current": "§5 historical multiview M2, MAE only"
+    },
+    {
+      "display": "§6.1",
+      "row": "Relative reduction",
+      "analysis_id": "reduction",
+      "score": "relative_shift",
+      "population": "I4",
+      "sources": [
+        "omission.percentage_reduction"
+      ],
+      "select": "pooled",
+      "coverage": "included",
+      "current": "§6 relative reduction and directions"
+    },
+    {
+      "display": "§6.1",
+      "row": "Represented",
+      "analysis_id": "pooled_omission",
+      "score": "seen",
+      "population": "I4",
+      "sources": [
+        "omission.levels"
+      ],
+      "select": "seen_shift",
+      "coverage": "included",
+      "current": "Table 2"
+    },
+    {
+      "display": "§6.1",
+      "row": "Omission increment",
+      "analysis_id": "pooled_omission",
+      "score": "gap",
+      "population": "I4",
+      "sources": [
+        "omission.levels"
+      ],
+      "select": "excluded_minus_seen",
+      "coverage": "included",
+      "current": "Table 2"
+    },
+    {
+      "display": "§6.1",
+      "row": "Abdominal projection",
+      "analysis_id": "pooled_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / matrix / evaluated=abdominal_projection / omitted=abdominal_projection",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "Abdominal projection",
+      "analysis_id": "pooled_omission",
+      "score": "gap",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / excluded_minus_seen / evaluated=abdominal_projection",
+      "coverage": "included",
+      "current": "§6 extra shifts by operation"
+    },
+    {
+      "display": "§6.1",
+      "row": "Torso minus hip width",
+      "analysis_id": "pooled_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / matrix / evaluated=torso_taper / omitted=torso_taper",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "Torso minus hip width",
+      "analysis_id": "pooled_omission",
+      "score": "gap",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / excluded_minus_seen / evaluated=torso_taper",
+      "coverage": "included",
+      "current": "§6 extra shifts by operation"
+    },
+    {
+      "display": "§6.1",
+      "row": "Gluteal projection",
+      "analysis_id": "pooled_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / matrix / evaluated=gluteal_projection / omitted=gluteal_projection",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "Gluteal projection",
+      "analysis_id": "pooled_omission",
+      "score": "gap",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / excluded_minus_seen / evaluated=gluteal_projection",
+      "coverage": "included",
+      "current": "§6 extra shifts by operation"
+    },
+    {
+      "display": "§6.1",
+      "row": "Torso minus lower-body width",
+      "analysis_id": "pooled_omission",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / matrix / evaluated=upper_lower_distribution / omitted=upper_lower_distribution",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "Torso minus lower-body width",
+      "analysis_id": "pooled_omission",
+      "score": "gap",
+      "population": "I4",
+      "sources": [
+        "omission.contrasts"
+      ],
+      "select": "pooled / I4 / excluded_minus_seen / evaluated=upper_lower_distribution",
+      "coverage": "included",
+      "current": "§6 extra shifts by operation"
+    },
+    {
+      "display": "§6.1",
+      "row": "Shift directions",
+      "analysis_id": "directions",
+      "score": "cell_count",
+      "population": "I4",
+      "sources": [
+        "omission.directions"
+      ],
+      "select": "omitted_shift",
+      "coverage": "included",
+      "current": "§6 relative reduction and directions"
+    },
+    {
+      "display": "§6.1",
+      "row": "MAE directions",
+      "analysis_id": "directions",
+      "score": "cell_count",
+      "population": "all",
+      "sources": [
+        "omission.directions"
+      ],
+      "select": "original_MAE",
+      "coverage": "included",
+      "current": "§6 relative reduction and directions"
+    },
+    {
+      "display": "§6.1",
+      "row": "Dispersion",
+      "analysis_id": "sd",
+      "score": "sd",
+      "population": "all",
+      "sources": [],
+      "outside_package": "Original predictions",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "Pixel overlap",
+      "analysis_id": "overlap",
+      "score": "overlap",
+      "population": "I4",
+      "sources": [
+        "transfer.input_summary"
+      ],
+      "select": "I4 / all",
+      "coverage": "included",
+      "current": "§6 overlap and incomplete cases"
+    },
+    {
+      "display": "§6.1",
+      "row": "Incomplete pairs",
+      "analysis_id": "missingness",
+      "score": "attrition",
+      "population": "incomplete",
+      "sources": [
+        "review.slots"
+      ],
+      "select": "intended minus four_operations",
+      "outside_package": "Grade, body-size and missing-pair associations",
+      "coverage": "partial",
+      "current": "§6 overlap and incomplete cases"
+    },
+    {
+      "display": "§6.1",
+      "row": "<25",
+      "analysis_id": "BMI_early",
+      "score": "shift",
+      "population": "BMI1_I4",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "historical / mean_individual_fit_loss / I4 / excluded_shift",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "25–<30",
+      "analysis_id": "BMI_early",
+      "score": "shift",
+      "population": "BMI2_I4",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "historical / mean_individual_fit_loss / I4 / excluded_shift",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1",
+      "row": "≥30",
+      "analysis_id": "BMI_early",
+      "score": "shift",
+      "population": "BMI3_I4",
+      "sources": [
+        "omission.bmi_contrasts"
+      ],
+      "select": "historical / mean_individual_fit_loss / I4 / excluded_shift",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1 sensitivity",
+      "row": "original_MAE_all",
+      "analysis_id": "extension",
+      "score": "original",
+      "population": "all",
+      "sources": [
+        "aggregate.omission_sensitivity"
+      ],
+      "select": "50,000 and 500,000 draws",
+      "coverage": "included",
+      "current": "§6 original error and resampling"
+    },
+    {
+      "display": "§6.1 sensitivity",
+      "row": "original_MAE_I4",
+      "analysis_id": "extension",
+      "score": "original",
+      "population": "I4",
+      "sources": [
+        "aggregate.omission_sensitivity"
+      ],
+      "select": "50,000 and 500,000 draws",
+      "coverage": "included",
+      "current": "§6 original error and resampling"
+    },
+    {
+      "display": "§6.1 sensitivity",
+      "row": "excluded_shift_I4",
+      "analysis_id": "extension",
+      "score": "shift",
+      "population": "I4",
+      "sources": [
+        "aggregate.omission_sensitivity"
+      ],
+      "select": "50,000 and 500,000 draws",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.1 sensitivity",
+      "row": "reduction_pct",
+      "analysis_id": "extension",
+      "score": "relative_shift",
+      "population": "I4",
+      "sources": [
+        "aggregate.omission_sensitivity"
+      ],
+      "select": "50,000 and 500,000 draws",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.2",
+      "row": "Signed waist slope",
+      "analysis_id": "waist",
+      "score": "slope",
+      "population": "joint",
+      "sources": [
+        "waist.signed"
+      ],
+      "select": "R_visible / signed_slope",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.2",
+      "row": "Direct slope",
+      "analysis_id": "waist_direct",
+      "score": "magnitude",
+      "population": "joint",
+      "sources": [],
+      "outside_package": "Original numerical predictions for the edits",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.2",
+      "row": "Regional crossing counts",
+      "analysis_id": "waist_geometry",
+      "score": "crossings",
+      "population": "joint",
+      "sources": [
+        "waist.crossing_summary",
+        "waist.coverage"
+      ],
+      "select": "R_visible",
+      "outside_package": "Original joint geometry checks and face assignments",
+      "coverage": "partial",
+      "current": "Archive only"
+    },
+    {
+      "display": "§6.2",
+      "row": "Regional crossing counts",
+      "analysis_id": "waist_geometry",
+      "score": "crossings",
+      "population": "subset",
+      "sources": [
+        "waist.crossing_summary",
+        "waist.coverage"
+      ],
+      "select": "R_nonincreasing",
+      "outside_package": "Original joint geometry checks and face assignments",
+      "coverage": "partial",
+      "current": "§7 waist and crossing diagnostics, selected summaries"
+    },
+    {
+      "display": "§6.2",
+      "row": "Magnitude matching",
+      "analysis_id": "waist_geometry",
+      "score": "displacement",
+      "population": "joint",
+      "sources": [
+        "waist.magnitude_summary",
+        "waist_config"
+      ],
+      "select": "R_visible, 1,128 operation contrasts and 282 spans",
+      "outside_package": "Original joint geometry checks and face assignments",
+      "coverage": "partial",
+      "current": "§7 waist and crossing diagnostics, selected summaries"
+    },
+    {
+      "display": "§7.1",
+      "row": "Regional screen",
+      "analysis_id": "geometry",
+      "score": "regional",
+      "population": "meshes",
+      "sources": [],
+      "outside_package": "Original triangle and mask evidence",
+      "coverage": "protocol_only",
+      "current": "§7 waist and crossing diagnostics, selected summaries"
+    },
+    {
+      "display": "§7.1",
+      "row": "Repair mask change",
+      "analysis_id": "geometry",
+      "score": "xor",
+      "population": "repair_members",
+      "sources": [
+        "revision.repair_distributions"
+      ],
+      "select": "member / xor, counts only",
+      "outside_package": "Original triangle and mask evidence",
+      "coverage": "partial",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.1",
+      "row": "Coverage gradient",
+      "analysis_id": "coverage",
+      "score": "coverage",
+      "population": "bmi35",
+      "sources": [
+        "review.availability"
+      ],
+      "select": "Three BMI strata only. Higher cutoffs require separate evidence.",
+      "outside_package": "Original higher-threshold coverage records",
+      "coverage": "partial",
+      "current": "§7 waist and crossing diagnostics, selected summaries"
+    },
+    {
+      "display": "§7.1",
+      "row": "Coverage gradient",
+      "analysis_id": "coverage",
+      "score": "coverage",
+      "population": "waist120",
+      "sources": [
+        "review.availability"
+      ],
+      "select": "Three BMI strata only. Higher cutoffs require separate evidence.",
+      "outside_package": "Original higher-threshold coverage records",
+      "coverage": "partial",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.1",
+      "row": "complete_reduced_families",
+      "analysis_id": "repair",
+      "score": "range",
+      "population": "complete_repair",
+      "sources": [
+        "revision.repair_contrasts"
+      ],
+      "select": "complete_reduced_families / change in M2-M1",
+      "coverage": "included",
+      "current": "§7 waist and crossing diagnostics, selected summaries"
+    },
+    {
+      "display": "§7.1",
+      "row": "complete_reduced_families",
+      "analysis_id": "repair",
+      "score": "variance",
+      "population": "complete_repair",
+      "sources": [
+        "revision.repair_contrasts"
+      ],
+      "select": "complete_reduced_families / change in M2-M1",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.1",
+      "row": "complete_reduced_families",
+      "analysis_id": "repair",
+      "score": "range",
+      "population": "complete_repair",
+      "sources": [
+        "revision.repair_contrasts"
+      ],
+      "select": "complete_reduced_families / change in M1-M0_exposure",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.1",
+      "row": "partial_reduced_common_members",
+      "analysis_id": "repair",
+      "score": "variance",
+      "population": "partial_repair",
+      "sources": [
+        "revision.repair_contrasts"
+      ],
+      "select": "partial_reduced_common_members / change in M2-M1",
+      "coverage": "included",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.1",
+      "row": "matched_deformation_control_families",
+      "analysis_id": "repair",
+      "score": "variance",
+      "population": "movement",
+      "sources": [],
+      "outside_package": "Movement-control prediction summaries",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.3",
+      "row": "Direct conditioning",
+      "analysis_id": "texel",
+      "score": "mean_surface",
+      "population": "direct",
+      "sources": [],
+      "outside_package": "Original external scan evidence",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.3",
+      "row": "Direct and adjusted on common support",
+      "analysis_id": "texel",
+      "score": "mean_surface",
+      "population": "adjusted",
+      "sources": [],
+      "outside_package": "Original external scan evidence",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.3",
+      "row": "Common arm site",
+      "analysis_id": "arm",
+      "score": "arm",
+      "population": "common_arm",
+      "sources": [],
+      "outside_package": "Original external scan evidence",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    },
+    {
+      "display": "§7.3",
+      "row": "Girth residual",
+      "analysis_id": "arm",
+      "score": "arm_residual",
+      "population": "common_arm",
+      "sources": [],
+      "outside_package": "Original external scan evidence",
+      "coverage": "protocol_only",
+      "current": "Archive only"
+    }
+  ]
+}

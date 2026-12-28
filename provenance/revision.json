@@ -1,0 +1,74 @@
+{
+  "title": "SomatoConsistency: Reconstruction Sensitivity and Consistency Training in Synthetic Body-Fat Regression",
+  "methods_version": "0.4.1",
+  "paper_repository": "https://github.com/Ghuile/SomatoConsistency",
+  "joint_profile_sha256": "8f375efe21861e553c839db50212a0be762949945e4b4e466c6e575e1ed5a9d6",
+  "version": "0.5.4",
+  "status": "Reader materials, no independent release number assigned",
+  "baseline_date": "2026-12-13",
+  "version_scope": "Software baseline only",
+  "paper_authors": [
+    "Vasileios Nikolaou",
+    "Daqing Chen",
+    "Perry Xiao"
+  ],
+  "reader_identifier": "SHA-256 of MANIFEST.sha256, which covers all other reader files.",
+  "baseline_credit": [
+    "Vasileios Nikolaou",
+    "Daqing Chen",
+    "Perry Xiao"
+  ],
+  "archive_display_scope": {
+    "tables": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "figures": {
+      "1": "overview.svg",
+      "3": "selectivity.svg"
+    }
+  },
+  "archive_paper_tables": {
+    "Table_01.csv": "0c657b35bd58b456d9aa2e5ff7dd4b5c3aebc347efb882d7d96675636e56387f",
+    "Table_02.csv": "904c72ee750a7213ce2b1efbafcc5262a0468571055f4d84f5dad4feeb7b6741",
+    "Table_03.csv": "fb29d882429e17468881c0253497df76a204c7e6f476adf269dafb4548ffc314",
+    "Table_04.csv": "0942a27c56bd311739fd3ccc8f8579e81aa3e6e0c80a18f0794b315718e3727e",
+    "Table_05.csv": "f3e5159c666ad429620e42e695cd4643df3cbe143d0591e9c9b05d71020ea933",
+    "Table_06.csv": "434523ac955a10d55ba8f4d318470d8be5656d8b80935c829b0ce666901b8c6f",
+    "Table_07.csv": "d5f985b70be7a37fe34cea20762f09d881b92c313dbacbe19c128431661fca0a"
+  },
+  "archive_paper_figures": {
+    "overview.svg": "cba82c5074360d6e1b1926fc740c70e172e39e2f40b9000794ba829dfd6f3271",
+    "selectivity.svg": "6a531bc279d7855ddf62dbdd1c99e3b8999b0545a250487247208e64a0ec975a"
+  },
+  "archive_paper_selectivity_svg_sha256": "a65365ebd6eb528a75bfcb20a48956c821a23c8231457e4d88bbbb75189291a8",
+  "archive_precision": "Figure 3 uses three-decimal group summaries. Table 5 preserves directions of the pooled near-zero error limits in a separate field.",
+  "display_scope": {
+    "Table 1": "print/Table_01.csv",
+    "Table 2": "print/Table_02.csv",
+    "Figure 1": "print/routes.svg",
+    "Figure 3": "print/scoring.svg",
+    "Figure 2": "Excluded diagnostic panel",
+    "Nomenclature": "Manuscript only"
+  },
+  "print_sha256": {
+    "Table_01.csv": "0c657b35bd58b456d9aa2e5ff7dd4b5c3aebc347efb882d7d96675636e56387f",
+    "Table_02.csv": "9900787731c2c72e3b59eb780405b245d03d19220bf7e4e523d893e3395d53a1",
+    "routes.svg": "9ff5b8184d4cb80a853a8171baa81c61a8f9bee84c3ac4599ec71681b3950807",
+    "scoring.svg": "6ebccc0ce0fa9f7b0870544237650e848eabfdee75633e16392b79391af14ff1"
+  },
+  "display_map": "docs/display_map.tsv",
+  "paper_orcids": [
+    "0009-0004-9436-2789",
+    "0000-0003-0030-1199",
+    "0000-0002-9036-3061"
+  ],
+  "correspondence": "nikolaov@lsbu.ac.uk",
+  "precision": "The two print CSVs and the SVGs for Figures 1 and 3 match their input files exactly. Points and bars use saved contrasts and intervals at three decimal places. The archived waist plot uses rounded estimates.",
+  "scope": "Research companion. Version fields refer to the historical software and methods. Archive fields describe the historical study displays."
+}

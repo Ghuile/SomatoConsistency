@@ -1,0 +1,5 @@
+group,kind,measure,n,median
+R_visible,operation,changed_px,1128,197.00
+R_visible,operation,surface_rms_mm,1128,9.20
+R_visible,span,changed_px,282,26.00
+R_visible,span,surface_rms_mm,282,1.76

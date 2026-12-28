@@ -1,0 +1,50 @@
+{
+  "assets/mhr/v1/code/LICENSE": {
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "size_bytes": 11560
+  },
+  "assets/mhr/v1/code/mhr/__init__.py": {
+    "sha256": "7a925b8b26a027be07ae001f03933ad0d34d36e6431b4516ca7328d3341cbf73",
+    "size_bytes": 744
+  },
+  "assets/mhr/v1/code/mhr/io.py": {
+    "sha256": "ca6b485a449aed75b6ffdc8b09065f95d1eccc955bb1d5781991d11d951a8b69",
+    "size_bytes": 3553
+  },
+  "assets/mhr/v1/code/mhr/mhr.py": {
+    "sha256": "2da57c370be3f9387370be6cec8542e7de459447ee9ee578bc3c35b9cdeb0a39",
+    "size_bytes": 11418
+  },
+  "assets/mhr/v1/code/mhr/utils.py": {
+    "sha256": "5be32c278aa8a8cc52f8abf578b34aa863125970ad0d148d1f6ebc913de24be6",
+    "size_bytes": 5056
+  },
+  "assets/mhr/v1/code/tools/mhr_smpl_conversion/conversion.py": {
+    "sha256": "2a1d7dd7f951b0a5ce75d12a3e5f5b57a31b6da4498267e08dd21918049fe317",
+    "size_bytes": 62950
+  },
+  "assets/mhr/v1/lod0/LICENSE.txt": {
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "size_bytes": 11358
+  },
+  "assets/mhr/v1/lod0/compact_v6_1.model": {
+    "sha256": "9b4e48e6216296c0a8a47e8e1d210b42ca8b194b9f61409adc5d7a3873dcf08e",
+    "size_bytes": 31179
+  },
+  "assets/mhr/v1/lod0/corrective-weight-c-order.npy": {
+    "sha256": "59ed7070b573a4fc08b8a1573d475405b0088c5cb4a242dde75109056369b6e2",
+    "size_bytes": 2651004128
+  },
+  "assets/mhr/v1/lod0/corrective_activation.npz": {
+    "sha256": "08cce62c1aed80c0ae2a87580c0e7b73b7a1efea56daa0cec25dbed5917e4909",
+    "size_bytes": 3313540
+  },
+  "assets/mhr/v1/lod0/corrective_blendshapes_lod0.npz": {
+    "sha256": "d7a98c2aac98a58ba1d5dc8d581c282ab781c8badc30f438da285c09a3d171fe",
+    "size_bytes": 2651004394
+  },
+  "assets/mhr/v1/lod0/lod0.fbx": {
+    "sha256": "f741aff3c3d00f45faececc17e9fb25ea13dd7fce32cb869326a78b48a2e9320",
+    "size_bytes": 30376016
+  }
+}

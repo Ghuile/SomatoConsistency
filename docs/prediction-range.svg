@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" aria-labelledby="title desc">
+<title id="title">Mean prediction range across compatible body shapes</title>
+<desc id="desc">For 294 people the mean range fell from 4.106 to 1.928 body-fat percentage points with consistency training, a 53.0% reduction.</desc>
+<rect width="960" height="284" rx="20" fill="#102D40"/>
+<path d="M 18 284 C 169 269 126 222 334 68" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 30 284 C 181 269 138 224 334 84" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 42 284 C 193 269 150 226 334 100" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 54 284 C 205 269 162 228 334 116" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 66 284 C 217 269 174 230 334 132" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 78 284 C 229 269 186 232 334 148" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 90 284 C 241 269 198 234 334 164" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 102 284 C 253 269 210 236 334 180" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 114 284 C 265 269 222 238 334 196" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 126 284 C 277 269 234 240 334 212" fill="none" stroke="#1F4956" stroke-width="1.6"/>
+<path d="M 334 36 V 248" stroke="#406073" stroke-width="1.5"/>
+<text x="34" y="57" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#DBE6ED" text-anchor="start">Across 294 people</text>
+<text x="30" y="149" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700" fill="#76E2CC" text-anchor="start">53.0%</text>
+<text x="34" y="191" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="start">narrower range</text>
+<text x="374" y="58" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="start">Mean range in percentage points</text>
+<text x="374" y="114" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#EDF5F8" text-anchor="start">M1   Augmentation</text>
+<rect x="375" y="128" width="440.000" height="25" rx="3" fill="#FFC481"/>
+<text x="833.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFC481" text-anchor="start">4.106</text>
+<text x="374" y="205" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#EDF5F8" text-anchor="start">M2   Augmentation + consistency</text>
+<rect x="375" y="219" width="206.605" height="25" rx="3" fill="#76E2CC"/>
+<text x="599.6049683390161" y="241" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#76E2CC" text-anchor="start">1.928</text>
+</svg>

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Cite the study using preferred-citation. The software authors are credited for the historical v0.5.4 baseline. Identify this companion by the SHA-256 of MANIFEST.sha256."
+title: "Code and aggregate results for SomatoConsistency: Reconstruction Sensitivity and Consistency Training in Synthetic Body-Fat Regression"
+authors:
+  - family-names: Nikolaou
+    given-names: Vasileios
+    affiliation: "London South Bank University"
+    orcid: "https://orcid.org/0009-0004-9436-2789"
+  - family-names: Chen
+    given-names: Daqing
+    affiliation: "London South Bank University"
+    orcid: "https://orcid.org/0000-0003-0030-1199"
+  - family-names: Xiao
+    given-names: Perry
+    affiliation: "London South Bank University"
+    orcid: "https://orcid.org/0000-0002-9036-3061"
+type: software
+repository-code: "https://github.com/Ghuile/SomatoConsistency"
+preferred-citation:
+  type: unpublished
+  title: "SomatoConsistency: Reconstruction Sensitivity and Consistency Training in Synthetic Body-Fat Regression"
+  authors:
+    - family-names: Nikolaou
+      given-names: Vasileios
+      affiliation: "London South Bank University"
+      email: "nikolaov@lsbu.ac.uk"
+      orcid: "https://orcid.org/0009-0004-9436-2789"
+    - family-names: Chen
+      given-names: Daqing
+      affiliation: "London South Bank University"
+      orcid: "https://orcid.org/0000-0003-0030-1199"
+    - family-names: Xiao
+      given-names: Perry
+      affiliation: "London South Bank University"
+      orcid: "https://orcid.org/0000-0002-9036-3061"
+  year: 2026

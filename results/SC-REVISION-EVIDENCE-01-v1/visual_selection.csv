@@ -1,0 +1,13 @@
+model,objective,passes
+cnn_frontal,M0,30
+cnn_frontal,M1,16
+cnn_frontal,M2,22
+cnn_multiview,M0,25
+cnn_multiview,M1,16
+cnn_multiview,M2,16
+deit_frontal,M0,7
+deit_frontal,M1,8
+deit_frontal,M2,7
+deit_multiview,M0,11
+deit_multiview,M1,11
+deit_multiview,M2,5

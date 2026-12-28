@@ -1,0 +1,9 @@
+Endpoint,People,M1,M2,M2 − M1 [95% interval]
+Prediction range,294,4.106,1.928,"−2.178 [−2.424, −1.969]"
+"Original MAE, all",300,2.856,2.948,"+0.092 [−0.013, +0.197]"
+"Original MAE, families",294,2.867,2.958,"+0.091 [−0.012, +0.194]"
+Mean of member errors,294,3.199,3.045,"−0.153 [−0.239, −0.070]"
+Error of family mean,294,2.933,2.978,"+0.045 [−0.039, +0.129]"
+MSE of family mean (pp²),294,13.580,14.125,"+0.545 [−0.179, +1.280]"
+Within-family variance (pp²),294,2.457,0.568,"−1.889 [−2.290, −1.576]"
+Mean member MSE (pp²),294,16.037,14.693,"−1.344 [−2.080, −0.662]"

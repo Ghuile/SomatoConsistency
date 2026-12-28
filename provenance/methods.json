@@ -1,0 +1,12 @@
+{
+  "methods_version": "0.4.1",
+  "source_sha256": {
+    "require": "2b1742548bc304d2cfc999bd63d5fc726f83ae4b3e11bb8f9f02c89df90c93c0",
+    "Regressor": "ba50fed3b1c896cbc1a75fc2c356642257b35357b184bcbfeea9b2b8169e9442",
+    "grouped_losses": "188e5507e9c99a2e736f37165d15a8f74add0a55e41c3f047765b800c7028739",
+    "eligible_count,original_micro_loss": "adff1a8387af0be85dd72efd32c30d7c9581ba4a0b4441db7bc6376b2bd21ce9",
+    "packed_loss": "5d7c38e2e4a2cc4acac990b35d3e043bbe31c26f94321ad37c139e3edc160995"
+  },
+  "metrics_sha256": "927dda932436d73cdf91783bf3e569d9e7b1dc96d90d2acc7b3cff0c00ace158",
+  "paired_sha256": "af07f2e9f96aa92e2388ca8de5ae1aec067b3093b8958191fc3a09e569c378c2"
+}

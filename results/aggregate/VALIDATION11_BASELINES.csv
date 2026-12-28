@@ -1,0 +1,7 @@
+model,n,mae,rmse,bias,r2
+recorded_sex_mean_1000,300,5.025,6.233,-0.225,0.446
+RFM_published,300,2.993,3.871,1.415,0.786
+Lee2017_equation2_direct_percent_additional_information,300,3.188,4.129,1.421,0.757
+Deurenberg1991_additional_information,300,4.356,5.565,-0.813,0.558
+F2_HGB_1000_fixed_historical_grid_setting,300,2.820,3.601,-0.200,0.815
+F2_MLP_1000_frozen_ensemble,300,2.687,3.435,-0.101,0.832

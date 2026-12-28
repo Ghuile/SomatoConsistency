@@ -1,0 +1,11 @@
+group,roster,endpoint,participants,M1,M2,delta,lo,hi,lo_direction
+historical,I4,excluded_shift,283,2.369,1.735,-0.635,-0.776,-0.467,
+historical,all,original_MAE,300,2.865,2.926,0.061,-0.019,0.129,
+historical,I4,original_MAE,283,2.920,2.977,0.057,-0.017,0.127,
+additional,I4,excluded_shift,283,2.215,1.624,-0.591,-0.665,-0.521,
+additional,all,original_MAE,300,2.839,2.897,0.058,-0.004,0.121,
+additional,I4,original_MAE,283,2.873,2.939,0.066,0.001,0.128,
+pooled,I4,excluded_shift,283,2.261,1.657,-0.604,-0.680,-0.532,
+pooled,all,original_MAE,300,2.846,2.905,0.059,0.000,0.118,positive
+pooled,I4,original_MAE,283,2.887,2.950,0.063,0.000,0.122,negative
+pooled,available,excluded_shift,294,2.256,1.651,-0.606,-0.680,-0.535,

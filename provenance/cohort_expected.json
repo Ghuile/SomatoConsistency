@@ -1,0 +1,43 @@
+{
+  "membership": {
+    "BATCH03_test": {
+      "n": 300
+    },
+    "BATCH03_training": {
+      "n": 1000
+    },
+    "BATCH03_validation": {
+      "n": 200
+    },
+    "CONTROL04": {
+      "n": 300
+    },
+    "MODERN01": {
+      "n": 24
+    },
+    "ROBUSTNESS07": {
+      "n": 300
+    },
+    "generation": {
+      "n": 400
+    },
+    "generation_training": {
+      "n": 300
+    },
+    "generation_validation": {
+      "n": 100
+    },
+    "inner_training": {
+      "n": 800
+    },
+    "inner_validation": {
+      "n": 200
+    },
+    "qualified": {
+      "n": 9953
+    },
+    "refit": {
+      "n": 1000
+    }
+  }
+}

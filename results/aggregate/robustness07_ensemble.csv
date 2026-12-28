@@ -1,0 +1,13 @@
+model_id,objective,n,family_n,mae,mean_range
+cnn_frontal,M0,300,294,2.848,7.632
+cnn_frontal,M1,300,294,2.786,4.063
+cnn_frontal,M2,300,294,2.863,1.840
+cnn_multiview,M0,300,294,2.718,4.622
+cnn_multiview,M1,300,294,2.733,1.761
+cnn_multiview,M2,300,294,2.686,0.926
+deit_frontal,M0,300,294,4.563,7.380
+deit_frontal,M1,300,294,4.319,4.181
+deit_frontal,M2,300,294,4.408,2.781
+deit_multiview,M0,300,294,4.352,4.977
+deit_multiview,M1,300,294,4.303,3.138
+deit_multiview,M2,300,294,4.228,1.575

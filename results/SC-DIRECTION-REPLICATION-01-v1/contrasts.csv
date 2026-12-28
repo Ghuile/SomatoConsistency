@@ -1,0 +1,15 @@
+group,roster,participants,endpoint,omitted,evaluated,delta,lo,hi
+pooled,I4,283,matrix,abdominal_projection,abdominal_projection,-0.607,-0.686,-0.532
+pooled,I4,283,seen_shift,,abdominal_projection,-0.935,-1.033,-0.841
+pooled,I4,283,excluded_minus_seen,,abdominal_projection,0.328,0.262,0.392
+pooled,I4,283,matrix,torso_taper,torso_taper,-0.535,-0.651,-0.431
+pooled,I4,283,seen_shift,,torso_taper,-0.524,-0.607,-0.447
+pooled,I4,283,excluded_minus_seen,,torso_taper,-0.011,-0.073,0.052
+pooled,I4,283,matrix,gluteal_projection,gluteal_projection,-0.261,-0.350,-0.174
+pooled,I4,283,seen_shift,,gluteal_projection,-0.471,-0.532,-0.413
+pooled,I4,283,excluded_minus_seen,,gluteal_projection,0.209,0.159,0.263
+pooled,I4,283,matrix,upper_lower_distribution,upper_lower_distribution,-1.013,-1.197,-0.814
+pooled,I4,283,seen_shift,,upper_lower_distribution,-0.526,-0.635,-0.419
+pooled,I4,283,excluded_minus_seen,,upper_lower_distribution,-0.487,-0.637,-0.323
+pooled,I4,283,seen_shift,,,-0.614,-0.668,-0.563
+pooled,I4,283,excluded_minus_seen,,,0.010,-0.040,0.061

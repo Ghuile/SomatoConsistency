@@ -1,0 +1,9 @@
+endpoint,people,M1,M2,delta,low,high
+original_abs_error_bf_pp,294,2.867,2.958,0.091,-0.012,0.194
+family_mae_bf_pp,294,3.199,3.045,-0.153,-0.239,-0.070
+range_bf_pp,294,4.106,1.928,-2.178,-2.424,-1.969
+family_centre_mse_bf_pp2,294,13.580,14.125,0.545,-0.179,1.280
+within_variance_bf_pp2,294,2.457,0.568,-1.889,-2.290,-1.576
+family_mse_bf_pp2,294,16.037,14.693,-1.344,-2.080,-0.662
+centre_mae_bf_pp,294,2.933,2.978,0.045,-0.039,0.129
+original_abs_error_bf_pp,300,2.856,2.948,0.092,-0.013,0.197

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345pt" height="155pt" viewBox="0 0 345 155">
+<rect width="345" height="155" fill="white"/>
+<rect x="0" y="1" width="85" height="90" fill="#EDF2F5"/>
+<rect x="0" y="1" width="1.7" height="90" fill="#005E83"/>
+<text x="6" y="11.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#005E83">Recorded inputs</text>
+<text x="6" y="22.618000000000002" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Height</text>
+<text x="6" y="31.817999999999998" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Waist girth</text>
+<text x="6" y="41.018" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Upper-arm girth</text>
+<text x="6" y="50.217999999999996" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Recorded sex</text>
+<line x1="6" x2="79" y1="57" y2="57" stroke="#ADBFCA" stroke-width="0.5"/>
+<text x="6" y="67.601" text-anchor="start" font-family="Arial" font-size="7.65" font-weight="700" fill="#152838">1,000 for training</text>
+<text x="6" y="76.601" text-anchor="start" font-family="Arial" font-size="7.65" font-weight="700" fill="#152838">300 for evaluation</text>
+<text x="6" y="85.601" text-anchor="start" font-family="Arial" font-size="7.65" font-weight="400" fill="#152838">Reused in checks</text>
+<rect x="102" y="1" width="102" height="29" fill="#EDF2F5"/>
+<rect x="102" y="1" width="1.7000000000000028" height="29" fill="#005E83"/>
+<text x="108" y="11.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#005E83">Direct route</text>
+<text x="108" y="22.618000000000002" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Use all four inputs</text>
+<rect x="102" y="40" width="102" height="51" fill="#EDF2F5"/>
+<rect x="102" y="40" width="1.7000000000000028" height="51" fill="#005E83"/>
+<text x="108" y="50.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#005E83">Synthetic route</text>
+<text x="108" y="61.618" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Fit the original mesh</text>
+<text x="108" y="70.818" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Build alternatives</text>
+<text x="108" y="80.018" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Render binary masks</text>
+<rect x="221" y="1" width="114" height="29" fill="#EDF2F5"/>
+<rect x="221" y="1" width="1.6999999999999886" height="29" fill="#005E83"/>
+<text x="227" y="11.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#005E83">Numerical predictor</text>
+<text x="227" y="22.618000000000002" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Multilayer perceptron</text>
+<rect x="221" y="40" width="114" height="51" fill="#EDF2F5"/>
+<rect x="221" y="40" width="1.6999999999999886" height="51" fill="#005E83"/>
+<text x="227" y="50.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#005E83">Visual predictor + sex</text>
+<text x="227" y="61.618" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">M0   Original only</text>
+<text x="227" y="70.818" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">M1   Add reconstructions</text>
+<text x="227" y="80.018" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">M2   Add agreement loss</text>
+<line x1="85" x2="101" y1="16" y2="16" stroke="#152838" stroke-width="0.88"/>
+<line x1="101" x2="98.0" y1="16" y2="17.9" stroke="#152838" stroke-width="0.88"/>
+<line x1="101" x2="98.0" y1="16" y2="14.1" stroke="#152838" stroke-width="0.88"/>
+<line x1="204" x2="220" y1="16" y2="16" stroke="#152838" stroke-width="0.88"/>
+<line x1="220" x2="217.0" y1="16" y2="17.9" stroke="#152838" stroke-width="0.88"/>
+<line x1="220" x2="217.0" y1="16" y2="14.1" stroke="#152838" stroke-width="0.88"/>
+<line x1="85" x2="101" y1="65" y2="65" stroke="#152838" stroke-width="0.88"/>
+<line x1="101" x2="98.0" y1="65" y2="66.9" stroke="#152838" stroke-width="0.88"/>
+<line x1="101" x2="98.0" y1="65" y2="63.1" stroke="#152838" stroke-width="0.88"/>
+<line x1="204" x2="220" y1="65" y2="65" stroke="#152838" stroke-width="0.88"/>
+<line x1="220" x2="217.0" y1="65" y2="66.9" stroke="#152838" stroke-width="0.88"/>
+<line x1="220" x2="217.0" y1="65" y2="63.1" stroke="#152838" stroke-width="0.88"/>
+<rect x="0" y="111" width="158" height="42" fill="#F8F0E9"/>
+<rect x="0" y="111" width="1.7" height="42" fill="#A24516"/>
+<text x="6" y="121.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#A24516">Recorded DXA body fat</text>
+<text x="6" y="132.618" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Training labels for both routes</text>
+<text x="6" y="141.81799999999998" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Test labels after prediction freeze</text>
+<rect x="176" y="111" width="169" height="42" fill="#EFF1F3"/>
+<rect x="176" y="111" width="1.6999999999999886" height="42" fill="#152838"/>
+<text x="182" y="121.805" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#152838">Training and evaluation</text>
+<text x="182" y="132.618" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">Fit to training labels. Score test error</text>
+<text x="182" y="141.81799999999998" text-anchor="start" font-family="Arial" font-size="7.7" font-weight="400" fill="#152838">and measure spread across shapes.</text>
+<line x1="158" x2="175" y1="132" y2="132" stroke="#A24516" stroke-width="0.88"/>
+<line x1="175" x2="172.0" y1="132" y2="133.9" stroke="#A24516" stroke-width="0.88"/>
+<line x1="175" x2="172.0" y1="132" y2="130.1" stroke="#A24516" stroke-width="0.88"/>
+<line x1="283" x2="283" y1="91" y2="100" stroke="#152838" stroke-width="0.88"/>
+<line x1="283" x2="215" y1="100" y2="100" stroke="#152838" stroke-width="0.88"/>
+<line x1="215" x2="215" y1="100" y2="110" stroke="#152838" stroke-width="0.88"/>
+<line x1="215" x2="213.1" y1="110" y2="107.0" stroke="#152838" stroke-width="0.88"/>
+<line x1="215" x2="216.9" y1="110" y2="107.0" stroke="#152838" stroke-width="0.88"/>
+<line x1="335" x2="344" y1="15" y2="15" stroke="#152838" stroke-width="0.88"/>
+<line x1="344" x2="344" y1="15" y2="100" stroke="#152838" stroke-width="0.88"/>
+<line x1="344" x2="283" y1="100" y2="100" stroke="#152838" stroke-width="0.88"/>
+</svg>

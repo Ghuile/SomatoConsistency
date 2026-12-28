@@ -1,0 +1,7 @@
+group,side,n,with_crossing,increased,new_pair
+R_visible,anchor,282,281,0,0
+R_visible,1_minus,282,281,50,275
+R_visible,1_plus,282,281,199,275
+R_nonincreasing,anchor,65,64,0,0
+R_nonincreasing,1_minus,65,64,0,61
+R_nonincreasing,1_plus,65,64,0,59

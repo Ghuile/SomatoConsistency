@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345pt" height="125pt" viewBox="0 0 345 125">
+<rect width="345" height="125" fill="white"/>
+<text x="1" y="8.686" text-anchor="start" font-family="Arial" font-size="7.9" font-weight="700" fill="#152838">Participants</text>
+<text x="150" y="8.686" text-anchor="middle" font-family="Arial" font-size="7.9" font-weight="700" fill="#152838">M1</text>
+<text x="180" y="8.686" text-anchor="middle" font-family="Arial" font-size="7.9" font-weight="700" fill="#152838">M2</text>
+<text x="268" y="8.686" text-anchor="middle" font-family="Arial" font-size="7.9" font-weight="700" fill="#152838">M2 − M1 [95% interval]</text>
+<rect x="0" y="14" width="345" height="13" fill="#EDF2F5"/>
+<text x="2" y="23.205" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#005E83">Omitted shift (pp)</text>
+<text x="212.3076923076923" y="22.967" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#005E83">−0.8</text>
+<line x1="212.3076923076923" x2="212.3076923076923" y1="28" y2="62" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="241.53846153846155" y="22.967" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#005E83">−0.6</text>
+<line x1="241.53846153846155" x2="241.53846153846155" y1="28" y2="62" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="270.7692307692308" y="22.967" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#005E83">−0.4</text>
+<line x1="270.7692307692308" x2="270.7692307692308" y1="28" y2="62" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="300.0" y="22.967" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#005E83">−0.2</text>
+<line x1="300.0" x2="300.0" y1="28" y2="62" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="329.2307692307692" y="22.967" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#005E83">0</text>
+<line x1="329.2307692307692" x2="329.2307692307692" y1="28" y2="62" stroke="#152838" stroke-width="0.7"/>
+<text x="2" y="39.72" text-anchor="start" font-family="Arial" font-size="8" font-weight="700" fill="#152838">Joint sample (n = 282)</text>
+<text x="150" y="39.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="700" fill="#152838">2.371</text>
+<text x="180" y="39.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="700" fill="#152838">1.736</text>
+<line x1="215.66923076923075" x2="259.0769230769231" y1="37" y2="37" stroke="#005E83" stroke-width="1.1"/>
+<line x1="215.66923076923075" x2="215.66923076923075" y1="34.3" y2="39.7" stroke="#005E83" stroke-width="0.9"/>
+<line x1="259.0769230769231" x2="259.0769230769231" y1="34.3" y2="39.7" stroke="#005E83" stroke-width="0.9"/>
+<polygon fill="#152838" points="236.42307692307693,34.8 238.62307692307692,37 236.42307692307693,39.2 234.22307692307695,37"/>
+<text x="2" y="56.72" text-anchor="start" font-family="Arial" font-size="8" font-weight="400" fill="#152838">No rise in crossing count (n = 65)</text>
+<text x="150" y="56.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="400" fill="#152838">2.445</text>
+<text x="180" y="56.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="400" fill="#152838">1.855</text>
+<line x1="217.86153846153846" x2="271.2076923076923" y1="54" y2="54" stroke="#005E83" stroke-width="1.1"/>
+<line x1="217.86153846153846" x2="217.86153846153846" y1="51.3" y2="56.7" stroke="#005E83" stroke-width="0.9"/>
+<line x1="271.2076923076923" x2="271.2076923076923" y1="51.3" y2="56.7" stroke="#005E83" stroke-width="0.9"/>
+<polygon fill="#A24516" points="241.56,52.56 244.44,52.56 244.44,55.44 241.56,55.44"/>
+<rect x="0" y="69" width="345" height="13" fill="#F7EFEA"/>
+<text x="2" y="78.20500000000001" text-anchor="start" font-family="Arial" font-size="8.25" font-weight="700" fill="#A24516">Absolute slope (pp/cm)</text>
+<text x="205.0" y="77.96700000000001" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#A24516">−0.02</text>
+<line x1="205.0" x2="205.0" y1="83" y2="117" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="243.0" y="77.96700000000001" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#A24516">0</text>
+<line x1="243.0" x2="243.0" y1="83" y2="117" stroke="#152838" stroke-width="0.7"/>
+<text x="281.0" y="77.96700000000001" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#A24516">0.02</text>
+<line x1="281.0" x2="281.0" y1="83" y2="117" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="319.0" y="77.96700000000001" text-anchor="middle" font-family="Arial" font-size="7.55" font-weight="400" fill="#A24516">0.04</text>
+<line x1="319.0" x2="319.0" y1="83" y2="117" stroke="#D4DEE4" stroke-width="0.35"/>
+<text x="2" y="94.72" text-anchor="start" font-family="Arial" font-size="8" font-weight="700" fill="#152838">Joint sample (n = 282)</text>
+<text x="150" y="94.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="700" fill="#152838">0.228</text>
+<text x="180" y="94.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="700" fill="#152838">0.258</text>
+<line x1="277.2" x2="324.7" y1="92" y2="92" stroke="#A24516" stroke-width="1.1"/>
+<line x1="277.2" x2="277.2" y1="89.3" y2="94.7" stroke="#A24516" stroke-width="0.9"/>
+<line x1="324.7" x2="324.7" y1="89.3" y2="94.7" stroke="#A24516" stroke-width="0.9"/>
+<polygon fill="#152838" points="300.0,89.8 302.2,92 300.0,94.2 297.8,92"/>
+<text x="2" y="111.72" text-anchor="start" font-family="Arial" font-size="8" font-weight="400" fill="#152838">No rise in crossing count (n = 65)</text>
+<text x="150" y="111.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="400" fill="#152838">0.256</text>
+<text x="180" y="111.754" text-anchor="middle" font-family="Arial" font-size="8.1" font-weight="400" fill="#152838">0.263</text>
+<line x1="218.3" x2="296.2" y1="109" y2="109" stroke="#A24516" stroke-width="1.1"/>
+<line x1="218.3" x2="218.3" y1="106.3" y2="111.7" stroke="#A24516" stroke-width="0.9"/>
+<line x1="296.2" x2="296.2" y1="106.3" y2="111.7" stroke="#A24516" stroke-width="0.9"/>
+<polygon fill="#A24516" points="254.86,107.56 257.74,107.56 257.74,110.44 254.86,110.44"/>
+</svg>

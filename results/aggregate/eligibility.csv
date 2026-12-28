@@ -1,0 +1,5 @@
+cycle,split,source_participants,eligible_age,observed_DXA,valid_DXA,common_anthropometry,qualified,excluded_age,excluded_target,excluded_scan,excluded_anthropometry
+2011-2012,development,9756,3769,2715,2604,3293,2533,5987,1054,111,71
+2013-2014,development,10175,3928,3114,2989,3487,2912,6247,814,125,77
+2015-2016,validation,9971,3818,2785,2622,3333,2576,6153,1033,163,46
+2017-2018,test,9254,3419,2250,1973,3018,1932,5835,1169,277,41

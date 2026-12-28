@@ -1,0 +1,58 @@
+{
+  "additional": [
+    4240682528,
+    3528801933,
+    2101532905,
+    1443386875,
+    3529192575,
+    1095227767,
+    386463878
+  ],
+  "after": {
+    "bit_generator": "PCG64",
+    "has_uint32": 1,
+    "state": {
+      "inc": 309505472369905288945969940647731003295,
+      "state": 327669010863070067270882133032724587863
+    },
+    "uinteger": 321441939
+  },
+  "algorithm": "UTF-8 SHA-256 as unsigned big-endian integer seeds NumPy PCG64. Draw one uint64 in [0, 2^32) per call, the seed_all intersection with numpy.random.seed. Reject duplicates including historical seeds.",
+  "before": {
+    "bit_generator": "PCG64",
+    "has_uint32": 0,
+    "state": {
+      "inc": 309505472369905288945969940647731003295,
+      "state": 242071054597071463110027130044654620067
+    },
+    "uinteger": 0
+  },
+  "draws": [
+    4240682528,
+    3528801933,
+    2101532905,
+    1443386875,
+    3529192575,
+    1095227767,
+    386463878
+  ],
+  "identifier": "SC-DIRECTION-REPLICATION-01-v1",
+  "ordered": [
+    1729,
+    2718,
+    3141,
+    4240682528,
+    3528801933,
+    2101532905,
+    1443386875,
+    3529192575,
+    1095227767,
+    386463878
+  ],
+  "original": [
+    1729,
+    2718,
+    3141
+  ],
+  "sha256": "dd2e22403225bf4688c71465781e8d70b4dad3589026eafd484ea7b7b039aa98"
+}

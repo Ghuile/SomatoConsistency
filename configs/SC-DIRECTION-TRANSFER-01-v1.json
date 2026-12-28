@@ -1,0 +1,194 @@
+{
+  "experiment": "SC-DIRECTION-TRANSFER-01-v1",
+  "ancestry": "Operation-clean inputs conditional on historical ordered full-pool selection and shared call budgets. Independent measurement anchor, reset x0 and local Jacobian. No known descendants.",
+  "retrospective": true,
+  "cnn": {
+    "batch": 32,
+    "input": "fixed 2.4 m 224 frontal uint8 /255, RIAGENDR==2",
+    "last_batch": 8,
+    "loss": "mean person mean smooth L1 beta=1, plus M2 weight one Eq.2 mean population variance on compatible subsets of size >=2 only, zero when empty, both effective-batch denominators",
+    "microbatch": 4,
+    "model": "cnn_frontal REGRESSOR 922945 parameters",
+    "optimizer": "AdamW torch defaults, lr 0.001, weight decay 0.01, norm clip 1",
+    "passes": 22,
+    "precision": "CUDA FP16 autocast FP32 loss GradScaler 1024",
+    "successful": 704,
+    "threads": 2
+  },
+  "environment": {
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "python": "3.11.17",
+    "torch": "2.8.0+cu128"
+  },
+  "order": [
+    [
+      "abdominal_projection",
+      1729,
+      "M1"
+    ],
+    [
+      "abdominal_projection",
+      1729,
+      "M2"
+    ],
+    [
+      "abdominal_projection",
+      2718,
+      "M1"
+    ],
+    [
+      "abdominal_projection",
+      2718,
+      "M2"
+    ],
+    [
+      "abdominal_projection",
+      3141,
+      "M1"
+    ],
+    [
+      "abdominal_projection",
+      3141,
+      "M2"
+    ],
+    [
+      "torso_taper",
+      1729,
+      "M1"
+    ],
+    [
+      "torso_taper",
+      1729,
+      "M2"
+    ],
+    [
+      "torso_taper",
+      2718,
+      "M1"
+    ],
+    [
+      "torso_taper",
+      2718,
+      "M2"
+    ],
+    [
+      "torso_taper",
+      3141,
+      "M1"
+    ],
+    [
+      "torso_taper",
+      3141,
+      "M2"
+    ],
+    [
+      "gluteal_projection",
+      1729,
+      "M1"
+    ],
+    [
+      "gluteal_projection",
+      1729,
+      "M2"
+    ],
+    [
+      "gluteal_projection",
+      2718,
+      "M1"
+    ],
+    [
+      "gluteal_projection",
+      2718,
+      "M2"
+    ],
+    [
+      "gluteal_projection",
+      3141,
+      "M1"
+    ],
+    [
+      "gluteal_projection",
+      3141,
+      "M2"
+    ],
+    [
+      "upper_lower_distribution",
+      1729,
+      "M1"
+    ],
+    [
+      "upper_lower_distribution",
+      1729,
+      "M2"
+    ],
+    [
+      "upper_lower_distribution",
+      2718,
+      "M1"
+    ],
+    [
+      "upper_lower_distribution",
+      2718,
+      "M2"
+    ],
+    [
+      "upper_lower_distribution",
+      3141,
+      "M1"
+    ],
+    [
+      "upper_lower_distribution",
+      3141,
+      "M2"
+    ]
+  ],
+  "mappings": [
+    {
+      "id": "01-semantic_active_set",
+      "name": "Abdominal projection",
+      "operation": "abdominal_projection",
+      "order": 1
+    },
+    {
+      "id": "02-semantic_active_set",
+      "name": "Torso minus hip width",
+      "operation": "torso_taper",
+      "order": 2
+    },
+    {
+      "id": "03-semantic_active_set",
+      "name": "Gluteal projection",
+      "operation": "gluteal_projection",
+      "order": 3
+    },
+    {
+      "id": "04-semantic_active_set",
+      "name": "Torso minus lower-body width",
+      "operation": "upper_lower_distribution",
+      "order": 4
+    }
+  ],
+  "pair": "Qualified original else archived qualified exact_sqp repair. Earliest retained semantic_control by native generation order. Include identical masks.",
+  "roster": "Refit all 1,000 development records. Earlier roles and training membership are held separately.",
+  "target": "training DXDTOPF in percentage points",
+  "outcomes": {
+    "accuracy": "mean per-fit absolute original error in BF pp, all 300 and I4. Population SD across 300 per fit.",
+    "bootstrap": "5000 PCG64 2026121201 crossed seed and participant paired percentile 95%, no adjustment. Common I4 draws. Fixed operations, keep participant masks.",
+    "inference": "After 24 checkpoints. Float16 batch 16, original archive order, inverse FP32. Save before label join.",
+    "missing": "Unavailable stays missing. Empty I4 means no primary. Stop on technical prediction failures.",
+    "primary": "M2 minus M1 absolute anchor to omitted alternative shift BF pp averaged equally over seeds, I4 people and fixed four operations",
+    "secondary": "Report aggregate omission and represented contrasts for complete families and available-family shifts."
+  },
+  "source": "VALIDATION11 matched_original_penalty",
+  "folds": [
+    "abdominal_projection",
+    "gluteal_projection",
+    "torso_taper",
+    "upper_lower_distribution"
+  ],
+  "scope": "Reader protocol extract. Individual membership, fitted states and historical runtime receipts remain outside this distribution."
+}

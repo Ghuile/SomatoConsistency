@@ -1,0 +1,4 @@
+roster,scoring,endpoint,n,units,contrast,reference,treatment,delta,low,high
+all_accuracy,fixed_ensemble_before_loss,original_abs_error_bf_pp,300,BF pp,M2-F2,2.687,2.863,0.176,0.056,0.296
+eligible_families,fixed_ensemble_before_loss,original_abs_error_bf_pp,294,BF pp,M2-F2,2.704,2.877,0.173,0.050,0.296
+eligible_families,fixed_ensemble_before_loss,family_mae_bf_pp,294,BF pp,M2-F2,2.704,2.966,0.262,0.144,0.382

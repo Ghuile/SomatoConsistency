@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345pt" height="155pt" viewBox="0 0 345 155">
+<rect x="0" y="0" width="345" height="155" fill="#FFFFFF"/>
+<rect x="0" y="1" width="85" height="85" fill="#EAF2F5"/>
+<rect x="0" y="1" width="2" height="85" fill="#005D78"/>
+<text x="7" y="15" text-anchor="start" font-family="Arial" font-size="10" font-weight="700" fill="#005D78">Four inputs</text>
+<text x="7" y="33" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Height</text>
+<text x="7" y="46" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Waist girth</text>
+<text x="7" y="59" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Upper-arm girth</text>
+<text x="7" y="72" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Recorded sex</text>
+<rect x="99" y="1" width="95" height="30" fill="#EAF2F5"/>
+<rect x="99" y="1" width="2" height="30" fill="#005D78"/>
+<text x="106" y="12" text-anchor="start" font-family="Arial" font-size="9.5" font-weight="700" fill="#005D78">Direct route</text>
+<text x="106" y="24" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Use all four inputs</text>
+<rect x="208" y="1" width="137" height="30" fill="#EAF2F5"/>
+<rect x="208" y="1" width="2" height="30" fill="#005D78"/>
+<text x="215" y="12" text-anchor="start" font-family="Arial" font-size="9.5" font-weight="700" fill="#005D78">Numerical MLP</text>
+<text x="215" y="24" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Predict body fat percentage</text>
+<line x1="85" y1="16.0" x2="95" y2="16.0" stroke="#142E40" stroke-width="1"/>
+<polygon points="94,13.4 98,16.0 94,18.6" fill="#142E40"/>
+<line x1="194" y1="16.0" x2="204" y2="16.0" stroke="#142E40" stroke-width="1"/>
+<polygon points="203,13.4 207,16.0 203,18.6" fill="#142E40"/>
+<rect x="99" y="37" width="95" height="49" fill="#EAF2F5"/>
+<rect x="99" y="37" width="2" height="49" fill="#005D78"/>
+<text x="106" y="48" text-anchor="start" font-family="Arial" font-size="9.5" font-weight="700" fill="#005D78">Synthetic route</text>
+<text x="106" y="60" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Fit meshes</text>
+<text x="106" y="71" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Render masks</text>
+<text x="106" y="82" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Add recorded sex</text>
+<rect x="208" y="37" width="137" height="49" fill="#EAF2F5"/>
+<rect x="208" y="37" width="2" height="49" fill="#005D78"/>
+<text x="215" y="48" text-anchor="start" font-family="Arial" font-size="9.5" font-weight="700" fill="#005D78">Frontal CNN</text>
+<text x="215" y="60" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">M0   Repeat the original</text>
+<text x="215" y="71" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">M1   Include reconstructions</text>
+<text x="215" y="82" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">M2   Add a variance penalty</text>
+<line x1="85" y1="61.5" x2="95" y2="61.5" stroke="#142E40" stroke-width="1"/>
+<polygon points="94,58.9 98,61.5 94,64.1" fill="#142E40"/>
+<line x1="194" y1="61.5" x2="204" y2="61.5" stroke="#142E40" stroke-width="1"/>
+<polygon points="203,58.9 207,61.5 203,64.1" fill="#142E40"/>
+<line x1="0" y1="93" x2="345" y2="93" stroke="#A6BCC6" stroke-width="0.7"/>
+<text x="2" y="106" text-anchor="start" font-family="Arial" font-size="9.5" font-weight="700" fill="#005D78">Training</text>
+<text x="59" y="106" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Both routes used DXA labels from 1,000 participants.</text>
+<text x="2" y="121" text-anchor="start" font-family="Arial" font-size="9.5" font-weight="700" fill="#005D78">Evaluation</text>
+<text x="59" y="121" text-anchor="start" font-family="Arial" font-size="9" font-weight="400" fill="#142E40">Visual predictions were frozen before linkage to test DXA values.</text>
+<rect x="0" y="131" width="345" height="23" fill="#142E40"/>
+<text x="172.5" y="146" text-anchor="middle" font-family="Arial" font-size="9.5" font-weight="700" fill="#FFFFFF">300 first fits     /     294 families     /     283 with all four operations</text>
+</svg>

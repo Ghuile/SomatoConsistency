@@ -1,0 +1,9 @@
+model_id,endpoint,updates,lambda_M2
+cnn_frontal,qualified_family_mean_range,704,1.0
+cnn_frontal,original_body_MAE,704,1.0
+cnn_multiview,qualified_family_mean_range,512,1.0
+cnn_multiview,original_body_MAE,512,1.0
+deit_frontal,qualified_family_mean_range,256,0.5
+deit_frontal,original_body_MAE,256,0.5
+deit_multiview,qualified_family_mean_range,352,1.0
+deit_multiview,original_body_MAE,352,1.0

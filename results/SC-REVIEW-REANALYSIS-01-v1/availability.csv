@@ -1,0 +1,4 @@
+axis,stratum,intended,four_operations,any_family,complete_repair
+bmi3,<25,100,97,99,89
+bmi3,25–<30,100,100,100,76
+bmi3,≥30,100,86,95,15

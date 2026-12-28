@@ -1,0 +1,5 @@
+model_id,range_mean,range_low,range_high,mae_mean,mae_low,mae_high
+cnn_frontal,-1.360,-1.560,-1.183,0.029,-0.084,0.102
+cnn_multiview,-0.574,-0.658,-0.480,-0.022,-0.085,0.026
+deit_frontal,-0.199,-0.658,0.446,0.030,-0.218,0.231
+deit_multiview,-0.987,-1.237,-0.718,-0.063,-0.232,0.105

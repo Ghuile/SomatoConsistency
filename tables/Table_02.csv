@@ -1,0 +1,10 @@
+Predictor,Inputs,MAE,RMSE,Bias,R²
+Sex-group mean,Sex,5.025,6.233,−0.225,0.446
+Relative fat mass,"Height, waist, sex",2.993,3.871,+1.415,0.786
+"Lee, Eq. 2","Height, waist, weight, age, sex, race",3.188,4.129,+1.421,0.757
+Deurenberg,"BMI, age, sex",4.356,5.565,−0.813,0.558
+Boosted trees,Four inputs,2.820,3.601,−0.200,0.815
+Numerical MLP,Four inputs,2.687,3.435,−0.101,0.832
+Frontal M0,"Original repeated, sex",2.771,3.505,+0.032,0.825
+Frontal M1,"Mask, sex",2.782,3.502,−0.159,0.825
+Frontal M2,"Mask, sex",2.863,3.627,+0.178,0.812

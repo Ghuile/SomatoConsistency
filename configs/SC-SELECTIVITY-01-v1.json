@@ -1,0 +1,117 @@
+{
+  "study": "SC-SELECTIVITY-01-v1",
+  "seeds": [
+    1729,
+    2718,
+    3141
+  ],
+  "methods": [
+    "M1",
+    "M2"
+  ],
+  "operations": [
+    "abdominal_projection",
+    "torso_taper",
+    "gluteal_projection",
+    "upper_lower_distribution"
+  ],
+  "n_anchor": 294,
+  "rules": {
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "budget_scope": "Count each native proposal including rejected evaluations, cap 6 per sign and dose within shared 800 calls and 300 s proposal time. Start/stop and replay checks, model basis, rendering, diagnostics and file I/O separate from optimizer.",
+    "coefficients": [
+      -3,
+      3
+    ],
+    "dose_choice": "most visible qualified pairs then smaller, stop if none",
+    "max_iterations_per_side": 6,
+    "max_slsqp_iterations": 40,
+    "objective": "minimum L2 coefficient step satisfying local analytic section Jacobian, relinearize at native output",
+    "pilot_doses_cm": [
+      1,
+      2
+    ],
+    "pose": "NHANES_STANDING_REF_V2",
+    "roster_rule": "refit generated pool, compatible baseline and four retained operations. Within sex and recorded waist bins <80, [80,100), [100,120), >=120 sort by waist then ID. Take floor((n-1)*q) for q=1/2 in outer bins and q=1/3,2/3 in middle bins. Empty cells left unfilled.",
+    "scale_fixed": [
+      0.7,
+      1.4
+    ],
+    "shared_calls": 800,
+    "shared_seconds": 300,
+    "signs": [
+      -1,
+      1
+    ],
+    "stopping": "first exact operator pass, no sign or dose warm starts, reject invalid contours, nonfinite or degenerate geometry",
+    "tolerance_cm": [
+      0.03,
+      0.03,
+      0.03
+    ],
+    "trust_radius": 0.55,
+    "visibility": "at least one different decoded frontal 224 binary pixel after frozen BOX and threshold"
+  },
+  "primary_cm": 1,
+  "secondary_dose": null,
+  "primary": "R_visible signed slope, absolute slope pp/cm and absolute omitted shift pp, levels and M2 minus M1. Equal participants, three paired seeds, four fixed omissions. Use achieved plus-minus denominator, absolute before all averaging. No threshold of preservation.",
+  "secondary": [
+    "Same profile on R_geom and nonincreasing subset",
+    "F2 signed and absolute ensemble response as context",
+    "I4 historic omitted shifts",
+    "original 300 MAE and cross-person SD (ddof=0 per fit) plus same roster",
+    "visible split separately by arithmetic mean operation/span ratio <=8 versus >8 pixels and <=6 versus >6 area-weighted RMS. Rounded pilot medians. Within-factor-two counts on both scales, no matched inference due to pilot nonoverlap. Area weights from anchor for all comparisons."
+  ],
+  "inference": "Archived cnn_frontal full precision decoding, CUDA autocast float16, eval, ordered 16 batches, 1463 fixed length with ignored padding for edits, original predictions replayed against pinned unlabelled archive. All 24 fits only, M2 lambda one. Recorded sex. F2 three-seed ensemble at recorded height, waist + achieved signed mesh delta, arm, sex. Ensemble before slope. No edited DXA.",
+  "native": "Reference LOD0 MODERN01 frozen_sections and FIT09 contour, input cm, torso c_spine1 joint 35 horizontal, arm joints 39/40, common scale fixed. Outputs must replay with np.array_equal on reloaded native vertices, skeleton, metric mesh and measurements. Archive max position 1e-6 m, max measurement 1e-4 cm.",
+  "geometry": "R_geom = I4 with both directions passing measurement, sign, valid contour, bounded fixed controls, no degenerate faces and exact native replay. Render failures are technical missingness, never assigned zero.",
+  "visibility": "R_visible = R_geom and at least one XOR pixel at 224 after exact preprocessing. Identical inputs have their actual zero response on R_geom. Keep equal predictions from distinct images.",
+  "crossings": "Regional strict 10 nm bilateral arm vs union torso. No exclusion. Sensitivity R_visible where neither edit has higher total strict count than anchor. Report new face pairs separately regardless of net count.",
+  "randomness": "No stochastic edit or render steps. Inference seed_all(1729), deterministic algorithms, cuDNN benchmark disabled. Save actual generator states before prediction.",
+  "temporal": "Attempt both signs from designated anchor for all 294. Report all 300. Source compatibility defines anchor only. No conditioning on predictions or DXA.",
+  "bootstrap": {
+    "bit_generator": "PCG64",
+    "draws": 5000,
+    "individual_only_below": 20,
+    "method": "linear",
+    "order": "ascending ID, seeds 1729 2718 3141. Same initial state per roster. Interleaved people and seed vectors, fixed operations, common draws for all paired quantities. Two-sided percentile 95%.",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "seed": 2026121201,
+    "state": {
+      "bit_generator": "PCG64",
+      "has_uint32": 0,
+      "state": {
+        "inc": 262237936534707068038731892186474712603,
+        "state": 234868605068410820698591275930049600600
+      },
+      "uinteger": 0
+    }
+  },
+  "ratio_rule": "Secondary attenuation = 100*(1-mean M2/mean M1), separately for mean abs slope and nuisance. Gap = nuisance minus waist attenuation. Require M1 > 0.1 pp for nuisance and > 0.1/(2*dose) pp/cm for waist in point and ALL draws. Guard several FP16 steps near normalized |z|=4 (step ~0.034 pp with archived SD 8.61). No participant prediction ratios.",
+  "retrospective": true,
+  "scope": "Reader protocol extract. Individual membership, fitted states and historical runtime receipts remain outside this distribution."
+}

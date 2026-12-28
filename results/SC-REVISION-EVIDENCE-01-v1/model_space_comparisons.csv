@@ -1,0 +1,7 @@
+protocol,endpoint,n,mean,low,high
+nomo_within_mhr_sex_free,first_retained,24,-2.44,-3.30,-1.49
+nomo_within_mhr_sex_free,coverage_full_mean_mean_mm,24,-3.71,-4.48,-2.74
+nomo_within_mhr_sex_free,coverage_full_mean_best_mm,24,-2.72,-3.46,-1.84
+hbw_within_mhr_domain_shift_sex_free,first_retained,9,1.02,0.55,1.48
+hbw_within_mhr_domain_shift_sex_free,coverage_full_mean_mean_mm,9,-0.91,-1.85,-0.02
+hbw_within_mhr_domain_shift_sex_free,coverage_full_mean_best_mm,9,-0.25,-0.70,0.18

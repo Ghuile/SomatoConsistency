@@ -1,0 +1,5 @@
+roster,n,endpoint,M1,M2,delta,lo,hi
+R_visible,282,absolute_slope,0.228,0.258,0.030,0.018,0.043
+R_visible,282,nuisance,2.371,1.736,-0.635,-0.777,-0.480
+R_nonincreasing,65,absolute_slope,0.256,0.263,0.007,-0.013,0.028
+R_nonincreasing,65,nuisance,2.445,1.855,-0.590,-0.762,-0.397

@@ -1,0 +1,9 @@
+endpoint,people,paired_seeds,draws,stream,bit_generator,units,nonpositive,quantiles,interval,status,low,high
+original_MAE_all,300,10,50000,2026121201,PCG64,pp,1414,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",-0.002,0.119
+original_MAE_I4,283,10,50000,2026121201,PCG64,pp,1159,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",0.001,0.124
+excluded_shift_I4,283,10,50000,2026121201,PCG64,pp,50000,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",-0.680,-0.532
+reduction_pct,283,10,50000,2026121201,PCG64,%,0,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",24.4,29.0
+original_MAE_all,300,10,500000,2026121201,PCG64,pp,13935,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",-0.002,0.119
+original_MAE_I4,283,10,500000,2026121201,PCG64,pp,11022,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",0.002,0.124
+excluded_shift_I4,283,10,500000,2026121201,PCG64,pp,500000,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",-0.679,-0.532
+reduction_pct,283,10,500000,2026121201,PCG64,%,0,linear 0.025 0.975,pointwise 95% unadjusted,"retrospective extension, verified prefix",24.4,29.0

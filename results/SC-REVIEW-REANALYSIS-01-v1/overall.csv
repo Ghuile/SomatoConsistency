@@ -1,0 +1,12 @@
+roster,inference,endpoint,n,M1,M2,delta,low,high
+all_accuracy,crossed_people_seeds,original_abs_error_bf_pp,300,2.856,2.948,0.092,-0.013,0.197
+eligible_families,crossed_people_seeds,original_abs_error_bf_pp,294,2.867,2.958,0.091,-0.012,0.194
+eligible_families,crossed_people_seeds,family_mae_bf_pp,294,3.199,3.045,-0.153,-0.239,-0.070
+eligible_families,crossed_people_seeds,centre_mae_bf_pp,294,2.933,2.978,0.045,-0.039,0.129
+eligible_families,crossed_people_seeds,range_bf_pp,294,4.106,1.928,-2.178,-2.424,-1.969
+eligible_families,crossed_people_seeds,family_mse_bf_pp2,294,16.037,14.693,-1.344,-2.080,-0.662
+eligible_families,crossed_people_seeds,family_centre_mse_bf_pp2,294,13.580,14.125,0.545,-0.179,1.280
+eligible_families,crossed_people_seeds,within_variance_bf_pp2,294,2.457,0.568,-1.889,-2.290,-1.576
+all_accuracy,fixed_people_only,original_abs_error_bf_pp,300,2.782,2.863,0.081,0.004,0.161
+eligible_families,fixed_people_only,range_bf_pp,294,4.064,1.840,-2.224,-2.357,-2.094
+five_member_families,crossed_people_seeds,range_bf_pp,283,4.121,1.922,-2.198,-2.451,-1.984

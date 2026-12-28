@@ -1,0 +1,5 @@
+group,unit,metric,n
+frontal,member,xor,898
+frontal,person_mean,xor,180
+lateral,member,xor,898
+lateral,person_mean,xor,180
