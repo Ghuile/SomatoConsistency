@@ -1,5 +1,7 @@
 # Reading the SomatoConsistency results
 
+> **January revision.** The [revised reader](../revised/README.md) contains the updated displays and [paired scoring analysis](../revised/docs/interaction.md). This page documents the earlier companion.
+
 [Companion](../README.md) · [Study protocol](protocol.md) · [Endpoint map](endpoints.json) · [Worked example](../methods/README.md)
 
 **Choose the prediction rule before comparing errors.** Penalising disagreement between synthetic shapes made body-fat predictions more stable. Whether mean absolute error (MAE) fell depended on which prediction a user received.
@@ -45,7 +47,7 @@ The [alternative penalty](../tables/Table_04.csv) changed eligibility, weighting
 
 [Archived T5](../tables/Table_05.csv) measures absolute prediction change from anchor to alternative after withholding one operation from training. Mean shift fell from 2.261 to 1.657 pp across 283 people and ten paired seeds. This 26.7% reduction concerns a specified pair. Table 1’s 53.0% reduction concerns the whole family under different training. Averaging available shifts within each of 294 people gave a change of −0.606 pp. The analysis excluded missing pairs without assigning a zero shift.
 
-[Current Table 2](../print/Table_02.csv) shows the pooled levels and contrasts. Compare each omitted fold with the three folds retaining the operation, each omitting another one. Omission added 0.855 pp under M1 and 0.865 pp under M2. The difference of +0.010 [−0.040, +0.061] pp offers little support for a specific reduction in the added effect of omission. Across pairs, the median share of altered pixels affected by at least one other operation was 68.1%. Smoothing responses to related silhouette changes could explain part of the result.
+[December Table 2](../print/Table_02.csv) shows the pooled levels and contrasts. Compare each omitted fold with the three folds retaining the operation, each omitting another one. Omission added 0.855 pp under M1 and 0.865 pp under M2. The difference of +0.010 [−0.040, +0.061] pp offers little support for a specific reduction in the added effect of omission. Across pairs, the median share of altered pixels affected by at least one other operation was 68.1%. Smoothing responses to related silhouette changes could explain part of the result.
 
 Original MAE rose by 0.059 pp on 300 and 0.063 pp on 283. The pooled lower limits at 5,000 draws rounded to zero from above and below respectively. At 500,000 draws the intervals were [−0.002, +0.119] and [+0.002, +0.124] pp. The extension reduces simulation noise alone. The practical cost remains uncertain.
 

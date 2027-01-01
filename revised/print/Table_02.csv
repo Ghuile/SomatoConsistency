@@ -1,0 +1,6 @@
+Endpoint,n,M1,M2,M2 − M1 [95% interval]
+"Shift, operation withheld",283,2.261,1.657,"−0.604 [−0.680, −0.532]"
+"Shift, operation represented",283,1.406,0.792,"−0.614 [−0.668, −0.563]"
+Extra shift with omission,283,0.855,0.865,"+0.010 [−0.040, +0.061]"
+"Original fit MAE, all",300,2.846,2.905,"+0.059 [+0.000135, +0.118]"
+"Original fit MAE, complete",283,2.887,2.950,"+0.063 [−0.000136, +0.122]"

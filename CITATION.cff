@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the study using preferred-citation. The software authors are credited for the historical v0.5.4 baseline. Identify this companion by the SHA-256 of MANIFEST.sha256."
+message: "Use preferred-citation for the original study. Cite the January software with revised/CITATION.cff and the commit used. The software authors are credited for the historical v0.5.4 baseline. Identify this companion by the SHA-256 of MANIFEST.sha256."
 title: "Code and aggregate results for SomatoConsistency: Reconstruction Sensitivity and Consistency Training in Synthetic Body-Fat Regression"
 authors:
   - family-names: Nikolaou

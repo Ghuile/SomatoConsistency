@@ -1,5 +1,7 @@
 # SomatoConsistency study protocol
 
+> **January revision.** The [revised reader](../revised/README.md) contains the updated displays and [paired scoring analysis](../revised/docs/interaction.md). This page documents the earlier companion.
+
 The [display map](display_map.tsv) links the archived tables and figures to their locations in the paper. External surface comparisons appear only in the archive.
 
 [Companion](../README.md) · [Results and interpretation](supplement.md) · [Endpoint map](endpoints.json) · [Model and loss checks](../methods/README.md)

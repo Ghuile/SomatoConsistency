@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite the software and aggregate data with the Git commit used. The study has a separate citation in the repository root."
+repository-code: "https://github.com/Ghuile/SomatoConsistency"
+url: "https://github.com/Ghuile/SomatoConsistency/tree/main/revised"
+title: "SomatoConsistency: revised displays and paired scoring analysis"
+type: software
+date-released: 2027-01-01
+authors:
+  - family-names: Nikolaou
+    given-names: Vasileios
+    affiliation: "London South Bank University"
+    email: "nikolaov@lsbu.ac.uk"
+    orcid: "https://orcid.org/0009-0004-9436-2789"
+  - family-names: Chen
+    given-names: Daqing
+    affiliation: "London South Bank University"
+    orcid: "https://orcid.org/0000-0003-0030-1199"
+  - family-names: Xiao
+    given-names: Perry
+    affiliation: "London South Bank University"
+    orcid: "https://orcid.org/0000-0002-9036-3061"
+abstract: >-
+  Accompanying research software and aggregate data for the revised
+  SomatoConsistency study. The reader reconstructs two tables and two
+  diagrams and calculates the paired scoring interaction from three
+  seed means. Recomputing its interval requires authorised records.
+  Cite the specific revision by recording the full Git commit of this directory.

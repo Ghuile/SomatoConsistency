@@ -1,0 +1,6 @@
+key,people,unit,contrast,first,second,estimate,lower,upper
+reduction21,180,pp,post minus pre for M2 minus M1,-2.197,-2.219,-0.022,-0.098,0.053
+reduction10,180,pp,post minus pre for M1 minus M0,-4.352,-3.912,0.440,0.341,0.544
+absolute_slope,282,pp/cm,M2 minus M1,0.228,0.258,0.030,0.018,0.043
+signed_slope,282,pp/cm,M2 minus M1,0.187,0.248,0.061,0.042,0.081
+absolute_subset_slope,65,pp/cm,M2 minus M1,0.256,0.263,0.007,-0.013,0.028

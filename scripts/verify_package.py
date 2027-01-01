@@ -5,6 +5,8 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import tempfile
+import subprocess
+import sys
 from xml.etree import ElementTree as ET
 from evidence import ROOT, digest, validate, read
 from reproduce_tables import tables
@@ -77,6 +79,11 @@ def run(target=None, strict=False):
     if not __debug__:
         raise RuntimeError("Use normal Python without -O or -OO.")
     count = inventory(ROOT, strict=strict)
+    # The two editions have separate modules and display inputs.
+    subprocess.run(
+        [sys.executable, "-E", "-B", "-S", "-X", "utf8", "scripts/verify_package.py"],
+        cwd=ROOT / "revised", check=True
+    )
     validate()
     check_protocols(json.loads((ROOT/"provenance/revision.json").read_bytes()))
     check_evidence()
@@ -107,7 +114,7 @@ def run(target=None, strict=False):
                     out.write((tmp/name).read_bytes())
             verify_artifacts(target)
             print("Wrote the sixteen checked outputs to", target)
-    print(f"PASS: {count} files plus manifest. Four print files, seven archived tables, two archived diagrams and three supplementary tables match.")
+    print(f"PASS: {count} files plus manifest. The revised reader passed. Four earlier print files, seven archived tables, two archived diagrams and three supplementary tables match.")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,12 @@
 # Reproduce and check the results
 
+> **January revision.** The [revised reader](../revised/README.md) contains the updated displays and [paired scoring analysis](../revised/docs/interaction.md). This page documents the earlier companion.
+
 [Companion](../README.md) · [Environments](../environment/README.md) · [Data dictionary](inputs.md) · [Supplement](supplement.md)
 
-## 1. Rebuild the 16 files
+## 1. Rebuild the 16 earlier files
+
+The root verifier also runs the revised checks in memory. Use the [revised commands](../revised/README.md) to save the four new display files separately.
 
 Before running any scripts, compare the SHA-256 of `MANIFEST.sha256` with a value obtained independently from the authors or a trusted record. For example, from the folder containing the manifest run
 

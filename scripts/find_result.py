@@ -34,7 +34,7 @@ def heading(name):
 def markdown():
     lines = ["# Find a result", "",
              "[Companion](../README.md) · [Supplement](supplement.md) · [Data dictionary](inputs.md) · [Protocol](protocol.md)", "",
-             "Start with the [current display map](display_map.tsv). The paper uses [Table 1](../print/Table_01.csv), [Table 2](../print/Table_02.csv), [Figure 1](../print/routes.svg) and [Figure 3](../print/scoring.svg). Figure 2 is excluded. Headings below use historical numbering. Each link opens the available evidence. Several quantities can share a printed row. Counts refer to the population or unit defined for each record.", "",
+             "For the January paper, use the [revised result index](../revised/docs/results.md). The [December display map](display_map.tsv) links the earlier [Table 1](../print/Table_01.csv), [Table 2](../print/Table_02.csv), [Figure 1](../print/routes.svg) and [Figure 3](../print/scoring.svg). See the [Figure 2 guide](../revised/docs/figure2.md) to check the illustration in the paper. Headings below use historical numbering. Each link opens the available evidence. Several quantities can share a printed row. Counts refer to the population or unit defined for each record.", "",
              "To inspect the formula, selection rule, exclusions and resampling design for an entry, substitute its ID below. Use `--json` for machine-readable output. The records come from the [endpoint map](endpoints.json).", "",
              "```sh", "python -B -S scripts/find_result.py T1-01", "```", "",
              "## Archived tables and figures", "",
